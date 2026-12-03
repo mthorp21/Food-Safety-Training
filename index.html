@@ -1114,12 +1114,14 @@ window.FS = {
       learn: [
         { h: 'Children at the table', p: 'The standard, every table.', pts: [
           'Never set hot drinks or hot plates in front of or within reach of children.',
-          'Young children at the table? Fill mugs away from the table, or move them out of reach before you pour.',
+          'Young children at the table? Do not pour. Set the carafe next to the parents with their empty mugs.',
+          'Tell them: “I’m setting this here, away from little hands. Pour whenever you’re ready.”',
           'A hot chocolate for a child goes to the adult first, so they decide when it is ready.'
         ] },
         { h: 'The pour', pts: [
+          'Coffee is always poured at the table. Never fill mugs at the station.',
           'Hold the carafe by the handle, close to your body.',
-          'Pour at the table edge, away from laps, plates, and phones.',
+          'Pour away from the guest, at the table edge, clear of laps, plates, and phones.',
           'Mug out of reach? Ask the guest to slide it over. Never reach across a guest.',
           'Never pour into a mug a guest is holding.',
           'Fill to a finger below the rim.'
@@ -1147,17 +1149,17 @@ window.FS = {
           'For a guest, offer a cool, damp towel and let the manager take it from there.'
         ] }
       ],
-      vs: { good: 'Fills two mugs at the station and sets them in the middle of the table, away from the toddler.', bad: 'Pours over the table while the toddler reaches for the sugar.' },
+      vs: { good: 'Sets the carafe by the parents with their empty mugs. “I’m setting this here, away from little hands. Pour whenever you’re ready.”', bad: 'Fills mugs at the station and carries them full to the table, past the toddler.' },
       follow: 'A full coffee service at a table, a table with young children, and a to go hot drink hand off.',
       check: [
-        { q: 'Young children are at the table and the adults want coffee. You…', o: ['Pour carefully at the table', 'Fill the mugs away from the table and set them out of reach', 'Hand the carafe to the parents', 'Skip the coffee'], a: 1, why: 'Keep the pour away from small hands.' },
+        { q: 'Young children are at the table and the adults want coffee. You…', o: ['Pour carefully at the table', 'Fill the mugs at the station and set them out of reach', 'Set the carafe by the parents, and tell them why', 'Skip the coffee'], a: 2, why: 'The carafe goes by the parents, away from little hands. They pour when they are ready.' },
         { q: 'Hot drinks and hot plates never go…', o: ['In front of or within reach of children', 'In the center of the table', 'On a tray', 'Next to the sugar'], a: 0, why: 'Never in front of or within reach of children.' },
         { q: 'A guest holds their mug out for a refill. You…', o: ['Pour fast', 'Ask them to set it down, then pour', 'Pour slowly into their hand', 'Fill it halfway'], a: 1, why: 'Never pour into a mug a guest is holding.' },
         { q: 'Coffee splashes a guest. First move?', o: ['Put ice on it', 'Get a manager and offer a cool, damp towel', 'Rub butter on it', 'Keep going if they say they are fine'], a: 1, why: 'Cool, not icy. Every burn gets a manager.' }
       ],
       floor: [
-        { t: 'Run coffee service at a table with your trainer watching.', r: 'foh' },
-        { t: 'Show the young children standard at a table.', r: 'foh' },
+        { t: 'Pour coffee at the table, away from the guest, with your trainer watching.', r: 'foh' },
+        { t: 'At a table with young children, set the carafe by the parents and say the line.', r: 'foh' },
         { t: 'Lid, sleeve, and hand off a to go hot drink.', r: 'all' },
         { t: 'Pull a brew basket the safe way.', r: 'all' }
       ]
@@ -1344,7 +1346,7 @@ window.FS = {
     { q: 'You get a small cut on your finger. You…', o: ['Keep working', 'Tell a manager, bandage it, and put a glove over it', 'Rinse it and keep going', 'Wrap it in a napkin'], a: 1 },
     { q: 'A pan of oil catches fire. Never use…', o: ['A lid', 'Water', 'A Class K extinguisher', 'The hood suppression system'], a: 1 },
     { q: 'First aid for a burn from a hot pan is…', o: ['Ice', 'Butter', 'Cool running water for at least 10 minutes', 'Pop the blister'], a: 2 },
-    { q: 'Young children are at the table and the adults want coffee. You…', o: ['Pour at the table, slowly', 'Fill the mugs away from the table and set them out of reach', 'Let the kids hold the mugs', 'Hand the carafe to the parents'], a: 1 },
+    { q: 'Young children are at the table and the adults want coffee. You…', o: ['Pour at the table, slowly', 'Fill the mugs at the station and set them out of reach', 'Let the kids hold the mugs', 'Set the carafe by the parents with their empty mugs'], a: 3 },
     { q: 'A to go hot drink gets…', o: ['A lid pressed down all the way, a sleeve, and a carrier for two or more', 'A lid, stacked on a second cup', 'Just a lid', 'Plastic wrap'], a: 0 },
     { q: 'On a chemical label, which signal word means the more severe hazard?', o: ['Warning', 'Danger', 'Caution', 'Notice'], a: 1 },
     { q: 'Which SDS section lists the protective gear to wear?', o: ['Section 2', 'Section 4', 'Section 8', 'Section 14'], a: 2 },
@@ -1423,12 +1425,12 @@ window.REELS = {
     { k: 'pick', from: 1 },
     { k: 'order', t: 'The SDS sections that matter. Tap them in order.', items: ['Section 2: Hazards', 'Section 4: First aid', 'Section 6: Spills', 'Section 8: Protective gear'] },
     { k: 'pick', from: 2 },
-    { k: 'swipe', t: 'Myth or fact?', l: 'Myth', r: 'Fact', items: [
-      { t: 'Gloves are optional for a quick oven clean.', r: false, why: 'Oven cleaner is corrosive. Gloves every time.' },
-      { t: 'Goggles go on when you change dish machine chemicals.', r: true },
-      { t: 'Bleach and ammonia make a stronger cleaner.', r: false, why: 'Together they make a toxic gas.' },
-      { t: 'Use the dispenser to mix. Never eyeball it.', r: true },
-      { t: 'A new chemical means training before you use it.', r: true }
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Skipping gloves for a quick oven clean.', r: false, why: 'Oven cleaner is corrosive. Gloves every time.' },
+      { t: 'Goggles on to change the dish machine chemicals.', r: true },
+      { t: 'Mixing bleach and ammonia for a stronger clean.', r: false, why: 'Together they make a toxic gas.' },
+      { t: 'Mixing at the dispenser instead of eyeballing it.', r: true },
+      { t: 'Getting trained on a new chemical before you use it.', r: true }
     ] },
     { k: 'pick', from: 3 },
     { k: 'big', e: '📌', t: 'In Michigan, find the Right to Know poster.', s: 'It shows where the SDS live. A new or revised SDS gets a posted notice within 5 working days.' },
@@ -1466,12 +1468,12 @@ window.REELS = {
     { k: 'reveal', q: 'Guess. How long is a real handwash?', a: '20 seconds', s: 'Scrub for 10 to 15 of them. Hum the birthday song twice.' },
     { k: 'timer', t: 'Try it right now', s: 'At the handwash sink, with your trainer watching. Start the clock when the water hits your hands.', secs: 20 },
     { k: 'list', t: 'The wash', items: ['Handwash sink only', 'Warm water, at least 100°F, and soap', 'Scrub hands, wrists, nails, and between fingers', 'Paper towel dries and turns off the faucet'] },
-    { k: 'swipe', t: 'Myth or fact?', l: 'Myth', r: 'Fact', items: [
-      { t: 'Hand sanitizer counts as a handwash.', r: false, why: 'It never replaces a wash.' },
-      { t: 'Gloves go on clean, washed hands.', r: true },
-      { t: 'If your hands look clean, they are clean.', r: false, why: 'Germs don’t show.' },
-      { t: 'Touched your phone? Wash before food.', r: true },
-      { t: 'Cracked raw eggs? Wash before you touch toast.', r: true }
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Using hand sanitizer instead of a handwash.', r: false, why: 'It never replaces a wash.' },
+      { t: 'Putting gloves on clean, washed hands.', r: true },
+      { t: 'Skipping the wash because your hands look clean.', r: false, why: 'Germs don’t show.' },
+      { t: 'Washing after your phone, before you touch food.', r: true },
+      { t: 'Washing after cracking raw eggs, before you touch toast.', r: true }
     ] },
     { k: 'big', e: '🧤', t: 'No bare hands on ready to eat food.', s: 'Bread, fruit, garnish, desserts. Gloves, tongs, or deli tissue.' },
     { k: 'pick', from: 1 },
@@ -1518,11 +1520,11 @@ window.REELS = {
     ] },
     { k: 'pick', from: 2 },
     { k: 'list', t: 'On the line', items: ['Raw and ready never share a board, knife, or towel', 'Touched raw egg? Swap the utensil', 'Shells go in the trash. Then wash and change gloves'] },
-    { k: 'swipe', t: 'Myth or fact?', l: 'Myth', r: 'Fact', items: [
-      { t: 'Flipping the board over makes it clean.', r: false, why: 'Wash, rinse, sanitize.' },
-      { t: 'Wash produce even if you peel it.', r: true },
-      { t: 'Wiping cloths live in sanitizer between wipes.', r: true },
-      { t: 'Wiping your hands on your apron is fine before you plate.', r: false }
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Flipping the board over to use the other side.', r: false, why: 'Wash, rinse, sanitize.' },
+      { t: 'Washing produce even when you peel it.', r: true },
+      { t: 'Keeping wiping cloths in sanitizer between wipes.', r: true },
+      { t: 'Wiping your hands on your apron before you plate.', r: false, why: 'Wash them instead.' }
     ] },
     { k: 'vs' },
     { k: 'duet' }
@@ -1536,12 +1538,12 @@ window.REELS = {
       { e: '🐟', t: 'Fish', bad: true }, { e: '🦐', t: 'Shellfish', bad: true }, { e: '🧄', t: 'Garlic' },
       { e: '🌰', t: 'Tree nuts', bad: true }, { e: '🥜', t: 'Peanuts', bad: true }, { e: '🍔', t: 'Sesame', bad: true }
     ] },
-    { k: 'swipe', t: 'Where allergens hide', l: 'Myth', r: 'Fact', items: [
-      { t: 'Tahini is made from sesame.', r: true },
-      { t: 'Almond milk is a tree nut.', r: true },
-      { t: 'Classic Caesar dressing has fish in it.', r: true, why: 'Anchovies. Worcestershire sauce too.' },
-      { t: 'Most soy sauce is wheat free.', r: false, why: 'Most soy sauce is made with wheat.' },
-      { t: 'Shrimp counts as a fish allergen.', r: false, why: 'Shrimp is shellfish. Fish and shellfish are separate allergens.' }
+    { k: 'swipe', t: 'Where allergens hide', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Hummus for a guest with a sesame allergy.', r: false, why: 'Tahini is made from sesame.' },
+      { t: 'An almond milk latte for a guest with a tree nut allergy.', r: false, why: 'Almonds are a tree nut.' },
+      { t: 'Classic Caesar for a guest with a fish allergy.', r: false, why: 'Anchovies. Worcestershire sauce too.' },
+      { t: 'Checking the soy sauce label for a wheat allergy.', r: true, why: 'Most soy sauce is made with wheat.' },
+      { t: 'Treating shrimp and fish as two separate allergens.', r: true, why: 'Shrimp is shellfish. Fish and shellfish are separate allergens.' }
     ] },
     { k: 'pick', from: 1 },
     { k: 'big', e: '🍞', t: 'Never promise zero contact.', s: 'Shared kitchens share crumbs. Tell guests what the kitchen does, and let a manager answer what you are not sure of.' },
@@ -1558,12 +1560,12 @@ window.REELS = {
     { k: 'order', t: 'The 3 compartment sink. Tap it in order.', items: ['Scrape', 'Wash', 'Rinse', 'Sanitize', 'Air dry'] },
     { k: 'reveal', q: 'Towel dry or air dry?', a: 'Air dry. Always.', s: 'A towel puts germs right back on.' },
     { k: 'big', e: '🧪', t: 'Test the bucket.', s: 'Use a strip. Dirty, cloudy, or low? Mix a fresh one.' },
-    { k: 'swipe', t: 'Myth or fact?', l: 'Myth', r: 'Fact', items: [
-      { t: 'Sanitizer buckets sit below and away from food.', r: true },
-      { t: 'Bleach and ammonia together clean better.', r: false, why: 'Together they make a toxic gas. Never mix chemicals.' },
-      { t: 'A labeled food container is fine for chemicals.', r: false },
-      { t: 'The SDS book says what to do if a chemical splashes.', r: true },
-      { t: 'Kitchen knives go through the dish machine.', r: false, why: 'Hand wash only.' }
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Storing sanitizer buckets below and away from food.', r: true },
+      { t: 'Mixing bleach and ammonia to clean better.', r: false, why: 'Together they make a toxic gas. Never mix chemicals.' },
+      { t: 'Storing a chemical in a food container.', r: false, why: 'Someone will think it is food.' },
+      { t: 'Checking the SDS when a chemical splashes.', r: true },
+      { t: 'Running kitchen knives through the dish machine.', r: false, why: 'Hand wash only.' }
     ] },
     { k: 'big', e: '🧊', t: 'Ice is food.', s: 'Scoop with the scoop, handle up. Never a glass, a cup, or your hands.' },
     { k: 'pick', from: 2 },
@@ -1579,20 +1581,22 @@ window.REELS = {
   hot: [
     { k: 'big', e: '☕', t: 'Every pour is hot.', s: 'Fresh coffee can burn skin in seconds. Every hot drink gets handled with caution.' },
     { k: 'big', e: '🧒', t: 'Kids at the table change everything.', s: 'Never set hot drinks or hot plates in front of or within reach of children.' },
+    { k: 'sayit', t: '“I’m setting this away from little hands.”', s: 'Carafe next to the parents, with their empty mugs. Then: “Pour whenever you’re ready.”' },
     { k: 'pick', from: 0 },
     { k: 'spot', t: 'Tap every unsafe move', tiles: [
-      { e: '☕', t: 'Mug set at the edge, next to a toddler', bad: true }, { e: '🥤', t: 'Mugs filled at the station, set in the middle' },
+      { e: '☕', t: 'Mug set at the edge, next to a toddler', bad: true }, { e: '🥤', t: 'Mugs filled at the station and carried out', bad: true },
       { e: '🫗', t: 'Pouring over the table while a kid reaches', bad: true }, { e: '🫖', t: 'Tea pot set with the handle toward the guest' },
-      { e: '🙋', t: 'A guest holds their mug out and you pour', bad: true }, { e: '🏃', t: 'Rushing a full carafe across the room', bad: true }
+      { e: '🙋', t: 'A guest holds their mug out and you pour', bad: true }, { e: '👪', t: 'Carafe set by the parents, away from little hands' }
     ] },
-    { k: 'list', t: 'The pour', items: ['Carafe by the handle, close to your body', 'Pour at the table edge, away from laps and phones', 'Out of reach? Ask the guest to slide the mug over', 'Fill to a finger below the rim'] },
+    { k: 'list', t: 'The pour', items: ['At the table, every time. Never filled at the station', 'Carafe by the handle, close to your body', 'Pour away from the guest, clear of laps and phones', 'Out of reach? Ask the guest to slide the mug over', 'Fill to a finger below the rim'] },
     { k: 'sayit', t: '“Hot behind!”', s: 'And “Hot coming through.” Say it like you mean it.' },
     { k: 'order', t: 'To go hot drink. Tap it in order.', items: ['Fill to a finger below the rim', 'Press the lid down all the way around', 'Sleeve it', 'Two or more go in a carrier', 'Hand it off by the cup, not the lid'] },
-    { k: 'swipe', t: 'Myth or fact?', l: 'Myth', r: 'Fact', items: [
-      { t: 'You can pull the brew basket while it’s still dripping.', r: false, why: 'Wait until it stops.' },
-      { t: 'Ice helps a burn.', r: false, why: 'Cool running water. No ice, no butter.' },
-      { t: 'Every burn gets reported, guest or teammate.', r: true },
-      { t: 'A child’s hot chocolate goes to the adult first.', r: true }
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Filling mugs at the station and carrying them out.', r: false, why: 'Coffee is poured at the table, away from the guest.' },
+      { t: 'Pulling the brew basket while it’s still dripping.', r: false, why: 'Wait until it stops.' },
+      { t: 'Putting ice on a burn.', r: false, why: 'Cool running water. No ice, no butter.' },
+      { t: 'Reporting every burn, guest or teammate.', r: true },
+      { t: 'Handing a child’s hot chocolate to the adult first.', r: true }
     ] },
     { k: 'pick', from: 3 },
     { k: 'vs' },
@@ -1611,12 +1615,12 @@ window.REELS = {
     { k: 'big', e: '✋', t: 'Claw grip.', s: 'Fingertips tucked, knuckles guide the blade. Board on a damp towel so it can’t slide.' },
     { k: 'pick', from: 0 },
     { k: 'sayit', t: '“Sharp behind!”', s: 'Point down, edge back, at your side. Every time you move.' },
-    { k: 'swipe', t: 'Myth or fact?', l: 'Myth', r: 'Fact', items: [
-      { t: 'Hand a knife to a teammate, handle first.', r: false, why: 'Set it down and let them pick it up.' },
-      { t: 'Kitchen knives are hand wash only.', r: true },
-      { t: 'Drop a dirty knife in soapy water to soak.', r: false, why: 'Someone reaches in blind.' },
-      { t: 'Your knife is fine for opening a box.', r: false, why: 'Box cutter, blade retracted after.' },
-      { t: 'Citrus and garnish get cut on a board.', r: true }
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Handing a knife to a teammate, handle first.', r: false, why: 'Set it down and let them pick it up.' },
+      { t: 'Hand washing kitchen knives.', r: true },
+      { t: 'Dropping a dirty knife in soapy water to soak.', r: false, why: 'Someone reaches in blind.' },
+      { t: 'Opening a box with your knife.', r: false, why: 'Box cutter, blade retracted after.' },
+      { t: 'Cutting citrus and garnish on a board.', r: true }
     ] },
     { k: 'order', t: 'You got cut. Tap it in order.', items: ['Pressure with a clean towel', 'Tell a manager', 'Bandage, then a glove', 'Toss food with blood on it and sanitize the surface'] },
     { k: 'vs' },
@@ -1646,12 +1650,12 @@ window.REELS = {
     { k: 'sayit', t: '“Behind!” “Corner!”', s: 'Call outs keep the whole team on their feet.' },
     { k: 'big', e: '🌧️', t: 'Weather walks in the door.', s: 'Rain and snow come in on every shoe. Entry mats down. Mop and sign the entry when it’s wet. Shovel and salt outside.' },
     { k: 'pick', from: 1 },
-    { k: 'swipe', t: 'Myth or fact?', l: 'Myth', r: 'Fact', items: [
-      { t: 'Pick up broken glass by hand if you’re careful.', r: false, why: 'Broom and dustpan. Damp paper towel for tiny pieces.' },
-      { t: 'Glass near food or ice means it’s all thrown out.', r: true },
-      { t: 'Lift with your legs and keep the load close.', r: true },
-      { t: 'Running is fine when you’re in the weeds.', r: false },
-      { t: 'Report every injury, no matter how small.', r: true }
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Picking up broken glass by hand, carefully.', r: false, why: 'Broom and dustpan. Damp paper towel for tiny pieces.' },
+      { t: 'Throwing out food or ice that broken glass got near.', r: true },
+      { t: 'Lifting with your legs, the load close to you.', r: true },
+      { t: 'Running because you’re in the weeds.', r: false, why: 'Walk. Fast is fine, running is not.' },
+      { t: 'Reporting every injury, no matter how small.', r: true }
     ] },
     { k: 'pick', from: 0 },
     { k: 'vs' },
@@ -2104,7 +2108,7 @@ window.REELS = {
       doc.text((i + 1) + '. ' + l.title + ' (' + l.tag + ')', x0 + 16, y0);
     });
     function sig(img, name, role, x0) {
-      try { doc.addImage(img, 'PNG', x0, 444, 220, 56); } catch (e) {}
+      try { doc.addImage(img, 'PNG', x0, 444, 220, 56, undefined, 'FAST'); } catch (e) {}
       doc.setDrawColor(22, 22, 26); doc.setLineWidth(0.8); doc.line(x0, 504, x0 + 260, 504);
       doc.setFont('helvetica', 'bold'); doc.setFontSize(11); ink(); doc.text(name, x0, 520);
       doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor(110, 110, 115); doc.text(role + ', signed ' + s.date, x0, 533);
