@@ -403,6 +403,10 @@
     .rc .rc-in > *, .rc .rc-list li { opacity:1 !important; animation:none !important; }
     .rc-reveal, .rl-next.show.pulse { animation:none; }
   }
+  .rc-why-t { font-size:clamp(24px,6.6vw,34px); line-height:1.2; margin-bottom:0; }
+  .rc-what li > div { display:flex; flex-direction:column; gap:2px; }
+  .rc-what li b { font-weight:800; }
+  .rc-what li em { font-style:normal; font-weight:500; font-size:14.5px; opacity:.78; }
   /* SAFE SHIFT
      VOICE: bold, playful, kitchen floor energy. Short lines, big type.
      IDEA: a safety briefing that plays like a short video feed.
@@ -599,6 +603,103 @@
     #certSheet { position:absolute; left:0; top:0; width:100%; box-shadow:none !important; }
   }
   .cert::before, .cert::after { display:none !important; }
+  /* ===== Why then What layout ===== */
+  .hero-kick { display:inline-block; font-size:11px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--tomato); margin-bottom:.7rem; }
+  .grid2 { display:grid; grid-template-columns:1fr; gap:1rem; margin-bottom:1rem; align-items:start; }
+  .grid2 > * { margin:0 !important; }
+  .what-map { display:grid; gap:1rem; margin-bottom:1rem; }
+  .what-map .glass { margin:0; }
+  .what-h { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:.8rem; }
+  .what-h b { font-family:'Archivo',sans-serif; font-weight:900; font-size:18px; letter-spacing:-.01em; }
+  .what-h span { font-size:11px; font-weight:700; color:var(--ink-faint); text-transform:uppercase; letter-spacing:.1em; white-space:nowrap; }
+  .what-chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .what-chip { display:inline-flex; align-items:center; gap:7px; min-height:40px; padding:6px 13px 6px 8px; border:none; border-radius:999px; background:var(--soft); color:var(--ink); font:inherit; font-size:13.5px; font-weight:700; cursor:pointer; transition:transform .15s; }
+  .what-chip i { font-style:normal; font-size:18px; line-height:1; }
+  .what-chip em { font-style:normal; font-size:11px; font-weight:900; width:18px; height:18px; border-radius:50%; background:var(--mint); color:#fff; display:inline-flex; align-items:center; justify-content:center; }
+  .what-chip:hover { transform:translateY(-2px); }
+  .what-chip:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+  html[data-theme="dark"] .what-chip { background:rgba(255,255,255,.07); }
+  .steps3 { display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem; margin-bottom:1rem; }
+  .steps3 .step { margin:0; padding:1rem .9rem; }
+  .step-n { display:inline-flex; width:26px; height:26px; border-radius:50%; background:var(--mustard); color:#16161A; font-weight:900; font-size:13px; align-items:center; justify-content:center; margin-bottom:.5rem; }
+  .step b { display:block; font-family:'Archivo',sans-serif; font-weight:900; font-size:16px; }
+  .step p { font-size:12.5px; line-height:1.45; color:var(--ink-soft); margin-top:.2rem; }
+  #youCard .seg { margin-top:.2rem; }
+  .fine { font-size:12px; color:var(--ink-faint); margin-top:.6rem; }
+  .reset-line { text-align:center; font-size:12.5px; color:var(--ink-faint); margin:1.4rem 0 .5rem; }
+  .reset-line button { border:none; background:none; font:inherit; font-weight:800; color:var(--tomato); cursor:pointer; padding:6px 4px; }
+  #homeTop .glass { margin-bottom:1rem; }
+  /* lesson notes */
+  .lesson-head { margin-bottom:1rem; }
+  .why-card { background:linear-gradient(160deg, rgba(255,200,69,.22), rgba(255,200,69,.05)) , var(--card) !important; }
+  .why-text { font-family:'Archivo',sans-serif; font-weight:800; font-size:18px; line-height:1.4; letter-spacing:-.005em; margin-top:.35rem; color:var(--ink); }
+  .what-hint { font-size:12px; color:var(--ink-faint); margin-top:.15rem; }
+  .what-list { margin-top:.4rem; }
+  .what-item + .what-item { border-top:1px solid var(--hairline); }
+  .what-item > summary { list-style:none; display:flex; gap:10px; align-items:center; padding:.6rem 0; cursor:pointer; }
+  .what-item > summary::-webkit-details-marker { display:none; }
+  .what-item > summary > div { flex:1; }
+  .what-item > summary:focus-visible { outline:2px solid var(--ink); outline-offset:2px; border-radius:10px; }
+  .what-item .chev { width:9px; height:9px; border-right:2.5px solid var(--ink-faint); border-bottom:2.5px solid var(--ink-faint); transform:rotate(45deg); margin:0 4px 4px; transition:transform .2s; flex:none; }
+  .what-item[open] .chev { transform:rotate(225deg); margin-bottom:-4px; }
+  .what-item .pts { margin:0 0 .8rem 34px; }
+  .what-item .pts li { font-size:14px; }
+  .what-item > summary > span, .std-h span { flex:none; width:24px; height:24px; border-radius:50%; background:var(--ink); color:var(--card); font-size:12px; font-weight:900; display:inline-flex; align-items:center; justify-content:center; }
+  .what-list b { display:block; font-size:14.5px; }
+  .what-list em { display:block; font-style:normal; font-size:13px; color:var(--ink-soft); }
+  .std-h { display:flex; align-items:center; gap:10px; font-family:'Archivo',sans-serif; font-weight:900; font-size:17px; }
+  .std .pts { margin-top:.6rem; }
+  .std .pts li { font-size:14px; }
+  .rule-callout { margin:1.2rem 0 .4rem; padding:1rem 1.2rem; border-radius:18px; background:var(--mustard); color:#16161A; text-align:center; }
+  .rule-callout span { display:block; font-size:10.5px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; opacity:.7; }
+  .rule-callout b { display:block; font-family:'Archivo',sans-serif; font-weight:900; font-size:19px; line-height:1.3; margin-top:.2rem; }
+  /* accordions: guide and floor */
+  .acc { padding:0 !important; overflow:hidden; }
+  .acc > summary { list-style:none; display:flex; align-items:center; gap:12px; padding:1rem 1.15rem; cursor:pointer; min-height:60px; }
+  .acc > summary::-webkit-details-marker { display:none; }
+  .acc > summary > i { font-style:normal; font-size:24px; line-height:1; flex:none; }
+  .acc > summary > span { flex:1; font-weight:800; font-size:15.5px; line-height:1.25; }
+  .acc > summary small { display:block; font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:2px; }
+  .acc .chev { width:10px; height:10px; border-right:2.5px solid var(--ink-faint); border-bottom:2.5px solid var(--ink-faint); transform:rotate(45deg); margin:0 4px 4px; transition:transform .2s; flex:none; }
+  .acc[open] .chev { transform:rotate(225deg); margin-bottom:-4px; }
+  .acc > summary:focus-visible { outline:2px solid var(--ink); outline-offset:-4px; border-radius:18px; }
+  .acc-body { padding:0 1.15rem 1.15rem; }
+  .acc-st { flex:none; font-size:11.5px; font-weight:800; padding:5px 10px; border-radius:999px; background:var(--soft); color:var(--ink); }
+  .acc-st.ok { background:var(--mint); color:#fff; }
+  .acc-st.lock { color:var(--ink-faint); }
+  html[data-theme="dark"] .acc-st { background:rgba(255,255,255,.08); }
+  .floor-group .checklist { margin-top:.6rem; }
+  .ref + .ref { margin-top:1rem; }
+  .ref-t { font-size:10.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--tomato); }
+  .ref .pts { margin-top:.4rem; }
+  .ref .trow b { white-space:normal; }
+  .ref-rule { font-family:'Archivo',sans-serif; font-weight:900; font-size:16px; line-height:1.35; padding:.7rem .9rem; border-radius:14px; background:rgba(255,200,69,.22); margin-bottom:1rem; }
+  .rules-card .rules { list-style:none; counter-reset:r; margin-top:.5rem; display:grid; gap:0; }
+  .rules li { counter-increment:r; display:flex; align-items:flex-start; gap:10px; padding:.55rem 0; font-size:14.5px; font-weight:700; line-height:1.4; }
+  .rules li + li { border-top:1px solid var(--hairline); }
+  .rules li i { font-style:normal; font-size:18px; line-height:1.2; flex:none; width:24px; text-align:center; }
+  .rules li span::before { content:counter(r) '. '; color:var(--ink-faint); font-weight:800; }
+  /* tablet and desktop */
+  @media (min-width:760px) {
+    .what-map { grid-template-columns:1fr 1fr; align-items:start; }
+    .grid2 { grid-template-columns:1fr 1fr; }
+    #homeDo.solo { grid-template-columns:1fr; }
+    #homeDo.solo #youCard { max-width:none; }
+    .rules-card .rules { grid-template-columns:1fr 1fr; column-gap:2rem; }
+    .rules li:nth-child(2) { border-top:none; }
+    .step p { font-size:13.5px; }
+  }
+  @media (min-width:1000px) {
+    .page-wrap, .header-inner { max-width:1080px; }
+    .hero-sub { max-width:620px; }
+    .hero { padding-top:2.6rem; }
+    #page-test .page-inner, #testWrap { max-width:760px; margin-left:auto; margin-right:auto; }
+  }
+  @media (max-width:480px) {
+    .steps3 { gap:.45rem; }
+    .steps3 .step { padding:.85rem .7rem; }
+    .step p { font-size:12px; }
+  }
 
 </style>
 </head>
@@ -620,52 +721,39 @@
   <!-- HOME -->
   <section class="page active" id="page-home">
     <div class="hero rise d1">
+      <div class="hero-kick">Why it matters</div>
       <h1 class="hero-headline">Nobody gets hurt.<br><em>Nobody gets sick.</em></h1>
-      <p class="hero-sub">Slips and falls, guest safety, cuts, burns, chemicals, lifting, and food safety. Twelve swipe lessons, your floor checks, and one test.</p>
+      <p class="hero-sub">Every shift has wet floors, sharp knives, hot oil, and food that can make people sick. A few habits keep your team and your guests safe.</p>
     </div>
-    <div class="glass rise d2" id="youCard">
-      <div class="eyebrow">About you</div>
-      <div class="card-title" id="youTitle">Who is training today?</div>
-      <label class="field"><span>Your full name</span><input id="pfName" maxlength="60" autocomplete="name" placeholder="First and last name"></label>
-      <label class="field"><span>Restaurant</span><input id="pfRest" maxlength="60" autocomplete="organization" placeholder="Restaurant name"></label>
-      <label class="field"><span>Location</span><input id="pfLoc" maxlength="60" autocomplete="off" placeholder="City, street, or store number"></label>
-      <div class="card-body" style="margin-top:.6rem"><p>Goes on your certificate. Saved on this phone only.</p></div>
+    <div id="homeTop"></div>
+    <div class="section-label dot-green rise d2">What you’ll learn</div>
+    <div class="what-map rise d2" id="whatMap"></div>
+    <div class="section-label dot-green rise d3">How it works</div>
+    <div class="steps3 rise d3" id="stepsList"></div>
+    <div class="section-label dot-green rise d4">Get started</div>
+    <div class="grid2 rise d4" id="homeDo">
+      <div class="glass" id="youCard">
+        <div class="eyebrow">About you</div>
+        <div class="card-title" id="youTitle">Who is training today?</div>
+        <label class="field"><span>Your full name</span><input id="pfName" maxlength="60" autocomplete="name" placeholder="First and last name"></label>
+        <label class="field"><span>Restaurant</span><input id="pfRest" maxlength="60" autocomplete="organization" placeholder="Restaurant name"></label>
+        <label class="field"><span>Location</span><input id="pfLoc" maxlength="60" autocomplete="off" placeholder="City, street, or store number"></label>
+        <div class="field"><span>Your role</span></div>
+        <div class="seg" id="roleSeg" role="group" aria-label="Your role"></div>
+        <p class="fine" id="roleNote"></p>
+      </div>
+      <div class="glass" id="progressCard"></div>
     </div>
-    <div class="glass rise d2" id="progressCard"></div>
-    <div class="glass rise d3">
-      <div class="eyebrow">Your role</div>
-      <div class="card-body"><p id="roleNote"></p></div>
-      <div class="seg" id="roleSeg" role="group" aria-label="Your role"></div>
-    </div>
-    <div class="section-label dot-green rise d4">How it works</div>
-    <div class="glass rise d4"><ul class="pts num" id="stepsList"></ul></div>
-
-    <div class="section-label dot-green rise d5">Non negotiables</div>
-    <div class="glass rise d5">
-      <div class="card-body"><p>These hold the standard when it is easy, and protect it when it is hard.</p></div>
-      <ul class="pts" id="noGives"></ul>
-    </div>
-
-    <div class="section-label dot-green rise d6">Who collects it</div>
-    <div class="glass rise d6">
-      <div class="card-body"><p><strong>Every team member and every leader.</strong> Front of house, back of house, supervisors, and managers. Same standard for everyone.</p></div>
-    </div>
-
-    <div class="callout rise d7">
-      <b>New trainee on this phone?</b>
-      <p>Progress lives on this phone only.</p>
-      <div class="btn-row"><button class="btn" type="button" id="resetBtn">Start over</button></div>
-    </div>
+    <p class="reset-line rise d5">New trainee on this device? <button type="button" id="resetBtn">Start over</button></p>
   </section>
 
   <!-- LEARN -->
   <section class="page" id="page-learn">
     <div class="hero" id="learnHero">
       <h1 class="hero-headline">Twelve lessons.<br><em>One standard.</em></h1>
-      <p class="hero-sub">Swipe through. Play every card. Stack your XP.</p>
+      <p class="hero-sub">Every lesson starts with why it matters and what you’ll learn. Then you swipe and play.</p>
     </div>
     <div id="learnList">
-      <div class="section-label dot-sage">Lessons</div>
       <div id="lessonList"></div>
     </div>
     <div id="lessonView" hidden></div>
@@ -694,11 +782,11 @@
   <!-- GUIDE -->
   <section class="page" id="page-guide">
     <div class="hero">
-      <h1 class="hero-headline">The numbers,<br><em>right here.</em></h1>
-      <p class="hero-sub">Quick answers for the middle of a shift.</p>
+      <h1 class="hero-headline">The rules,<br><em>right here.</em></h1>
+      <p class="hero-sub">One rule per lesson. Tap a lesson for the numbers and steps.</p>
     </div>
-    <div id="guideSaves"></div>
     <div id="guideWrap"></div>
+    <div id="guideSaves"></div>
   </section>
 
 
@@ -760,54 +848,43 @@ window.FS = {
     'Every allergy travels with the order.'
   ],
   steps: [
-    ['Learn', 'Twelve swipe lessons. Guess, sort, spot, and play every card.'],
-    ['Follow', 'Your trainer shows it on the floor.'],
-    ['Do', 'You do it while your trainer watches.'],
-    ['Prove', 'A 40 question test. 90% to pass.'],
-    ['Sign and certify', 'You and your trainer both sign. You get a PDF certificate to share.']
+    ['Learn', '12 short lessons, about 5 minutes each.'],
+    ['Show', 'Your trainer shows it. You do it on the floor.'],
+    ['Prove', '40 questions, 90% to pass. Then you both sign.']
   ],
   lessons: [
     {
       id: 'hands', icon: '🧼', title: 'Clean Hands, Healthy Team', tag: 'Hygiene and illness', mins: 5,
-      why: 'Hands carry more foodborne illness into a restaurant than anything else. The fix takes twenty seconds.',
+      short: "Handwashing", grp: "food",
+      why: "Hands spread more foodborne illness in a restaurant than anything else. The fix takes 20 seconds.",
+      rule: "Wash before you glove. Sick means home.",
       learn: [
-        { h: 'The 20 second wash', pts: [
-          'Handwash sink only. Never a prep sink or the dish sink.',
-          'Warm running water, at least 100°F, and soap.',
-          'Scrub hands, wrists, between fingers, and under nails for 10 to 15 seconds.',
-          'Rinse, dry with a paper towel, and use the towel to turn off the faucet.',
-          'The whole wash takes at least 20 seconds. Hand sanitizer never replaces it.'
+        { h: "The 20 second wash", p: "Handwash sink, soap, scrub, paper towel.", pts: [
+          "Handwash sink only. Warm water, at least 100°F, and soap.",
+          "Scrub 10 to 15 seconds: hands, wrists, between fingers, under nails.",
+          "Dry with a paper towel and use it to turn off the faucet.",
+          "Sanitizer never replaces a wash."
         ] },
-        { h: 'When you wash', p: 'Every time your hands change jobs.', pts: [
-          'Start of shift and coming back from a break.',
-          'After the restroom, eating, drinking, or touching your phone, face, or hair.',
-          'After handling raw eggs or raw meat, and before touching anything ready to eat.',
-          'After bussing a table, scraping plates, or taking out trash.',
-          'After using chemicals, and before putting on gloves.'
+        { h: "When to wash", p: "Every time your hands change jobs.", pts: [
+          "Start of shift, after breaks, the restroom, eating, or your phone.",
+          "After raw eggs or raw meat, bussing, trash, or chemicals.",
+          "Before you put on gloves."
         ] },
-        { h: 'No bare hands on ready to eat food', p: 'Bread, fruit, garnish, desserts, and anything plated never touch bare skin.', pts: [
-          'Use gloves, tongs, or deli tissue.',
-          'Wash before you glove. Gloves go on clean hands.',
-          'Change gloves when they tear, get dirty, or you switch tasks, and always after raw food.',
-          'On one long task, change them at least every 4 hours.'
+        { h: "Gloves and ready to eat food", p: "No bare hands on ready to eat food.", pts: [
+          "Gloves, tongs, or deli tissue for bread, fruit, garnish, and plated food.",
+          "New gloves when torn, dirty, switching tasks, after raw food, and at least every 4 hours.",
+          "Hair back, beard covered, plain band only, short clean nails. Your drink is covered, with a straw."
         ] },
-        { h: 'Dress the part', pts: [
-          'Clean uniform and apron every shift.',
-          'Hair tied back or under a hat. Beards covered when you work with food.',
-          'No rings except a plain band, and no bracelets or watches when you handle food.',
-          'Short, clean nails. No polish or false nails unless you wear gloves.',
-          'Your drink lives in a covered cup with a straw, away from food.'
-        ] },
-        { h: 'Sick means home', p: 'Coming in sick is not teamwork. It puts every guest and every teammate at risk.', pts: [
-          'Tell a manager before your shift if you have vomiting, diarrhea, jaundice (yellow skin or eyes), a sore throat with fever, or an infected cut.',
-          'Also tell a manager if a doctor diagnoses you with Norovirus, Hepatitis A, Shigella, E. coli, or Salmonella.',
-          'Vomiting or diarrhea: stay home until you have gone 24 hours with no symptoms.',
-          'Call your manager before your shift, as early as you can. A text to a coworker is not a call out.'
-        ] },
-        { h: 'Cuts on your hands', pts: [
-          'A cut gets a bandage, then a glove over it.',
-          'Blood on food means the food is thrown out. Blood on a surface means clean and sanitize it.'
+        { h: "Sick means home", p: "Call your manager before your shift.", pts: [
+          "Vomiting, diarrhea, jaundice, sore throat with fever, or an infected cut: call before your shift.",
+          "Also report a diagnosis of Norovirus, Hepatitis A, Shigella, E. coli, or Salmonella.",
+          "After vomiting or diarrhea, come back only after 24 hours with no symptoms.",
+          "A text to a coworker is not a call out. A cut gets a bandage and a glove."
         ] }
+      ],
+      ref: [
+        { t: "Wash when", list: ["Start of shift and after breaks", "After the restroom, eating, or your phone", "After raw eggs or raw meat", "Before you glove"] },
+        { t: "Report it before your shift", list: "report" }
       ],
       vs: { good: 'Calls the manager before the shift: “I was sick last night.” The shift gets covered.', bad: 'Comes in anyway to help the team. By Sunday, half the line is out sick.' },
       follow: 'A full handwash at the handwash sink, then a glove change between handling raw eggs and plating toast.',
@@ -828,48 +905,35 @@ window.FS = {
     },
     {
       id: 'temps', icon: '🌡️', title: 'Time and Temperature', tag: 'The Danger Zone', mins: 5,
-      why: 'Germs grow fastest between 41°F and 135°F. Keep food out of that zone, or move it through fast.',
+      short: "Temperatures", grp: "food",
+      why: "Germs grow fastest between 41°F and 135°F. Keep food out of that zone, or move it through fast.",
+      rule: "41°F or below. 135°F or above. Probe it, never guess.",
       learn: [
-        { h: 'The Danger Zone', p: '41°F to 135°F.', pts: [
-          'Cold food holds at 41°F or below.',
-          'Hot food holds at 135°F or above.',
-          'Frozen food stays frozen solid.',
-          'TCS food needs time and temperature control: eggs, dairy, meat, seafood, cooked rice and potatoes, sauces, cut fruit, cut tomatoes, and cut leafy greens.'
+        { h: "The Danger Zone", p: "41°F to 135°F.", pts: [
+          "Cold holds at 41°F or below. Hot holds at 135°F or above.",
+          "TCS food needs it: eggs, dairy, meat, seafood, cooked rice and potatoes, sauces, cut fruit, cut tomatoes, cut leafy greens.",
+          "Items on time instead of temperature get a time label and are thrown out at 4 hours. Only items on your restaurant’s written list."
         ] },
-        { h: 'Cook it right', p: 'Probe the thickest part. Color and feel are not a temperature.', pts: [
-          'Chicken and all poultry: 165°F.',
-          'Burgers, sausage, and anything ground: 155°F.',
-          'Eggs cooked to order for a guest: 145°F.',
-          'Eggs cooked in a batch to hold hot: 155°F.',
-          'Fish, shrimp, and whole cuts of pork or beef: 145°F.',
-          'Anything reheated to hold hot: 165°F within 2 hours.',
-          'Undercooked items, like runny eggs or a rare burger, go only to guests who order them that way, with the menu’s consumer advisory.'
+        { h: "Cook temps", p: "Probe the thickest part.", pts: [
+          "Poultry 165°F. Ground meat 155°F. Fish and whole cuts 145°F.",
+          "Eggs to order 145°F. Eggs held hot 155°F. Reheat to hold: 165°F within 2 hours.",
+          "Undercooked items only when ordered that way, with the consumer advisory.",
+          "Sanitize the thermometer and check it in ice water. It should read 32°F."
         ] },
-        { h: 'Thermometers', pts: [
-          'Clean and sanitize the probe before and after every use.',
-          'Check it in ice water. It should read 32°F.',
-          'A thermometer that reads wrong goes to the manager, not back in the drawer.'
+        { h: "Cooling and thawing", p: "Two steps, six hours.", pts: [
+          "135°F to 70°F within 2 hours, then to 41°F within 4 more.",
+          "Shallow pans, an ice bath or ice wand, uncovered until cold.",
+          "Thaw in the cooler, under cold running water, or while cooking. Never on the counter."
         ] },
-        { h: 'Cool it in two steps', p: 'Cooked food goes from 135°F to 70°F within 2 hours, then to 41°F within 4 more hours.', pts: [
-          'Six hours total, or it is thrown out.',
-          'Missed 70°F at 2 hours? Reheat to 165°F and start over, or throw it out. Ask your manager.',
-          'Shallow pans, an ice bath or ice wand, and stirring speed it up.',
-          'Leave it uncovered until it is cold, and never stack hot pans.'
-        ] },
-        { h: 'Thaw it safely', pts: [
-          'In the cooler, under cold running water, or as part of cooking.',
-          'Never on the counter.'
-        ] },
-        { h: 'Label everything', p: 'No label, no use.', pts: [
-          'Every prepped or opened item gets a label: item, date made, and use by date.',
-          'Ready to eat TCS food keeps 7 days at 41°F or below. The day it was made counts as day 1.',
-          'First in, first out. Newest goes behind oldest.',
-          'Milk and cream for coffee stay cold. Never top off an old pitcher with new milk.'
-        ] },
-        { h: 'Time instead of temperature', p: 'Some items on the line may run on time instead of temperature.', pts: [
-          'They get a time label and are thrown out at 4 hours.',
-          'Only items on your restaurant’s written list run this way. Ask your manager which ones.'
+        { h: "Labels", p: "No label, no use.", pts: [
+          "Item, date made, and use by date.",
+          "Ready to eat TCS food keeps 7 days at 41°F. The day it was made is day 1.",
+          "First in, first out. Never top off old milk with new."
         ] }
+      ],
+      ref: [
+        { t: "The numbers", rows: "temps" },
+        { t: "Cooling", list: "cooling", num: true }
       ],
       vs: { good: 'Probes the chicken in the thickest part, reads 167°F, and plates it.', bad: 'Cuts it open, sees white meat, and calls it done.' },
       follow: 'A line check: probe the hot well and the cold rail, log the temps, and fix one that is out of range.',
@@ -890,31 +954,27 @@ window.FS = {
     },
     {
       id: 'raw', icon: '🥩', title: 'Keep Raw Away from Ready', tag: 'Cross contamination', mins: 3,
-      why: 'Germs ride from raw food to ready to eat food on hands, boards, knives, towels, and shelves. Break the ride.',
+      short: "Raw and ready", grp: "food",
+      why: "Germs ride from raw food to ready to eat food on hands, boards, knives, towels, and shelves. Your job is to break the ride.",
+      rule: "Raw below ready. Wash, rinse, and sanitize between.",
       learn: [
-        { h: 'Store it in cook order', p: 'The higher the cook temperature, the lower the shelf.', pts: [
-          'Top: ready to eat food, like cut fruit, cooked items, sauces, and dairy.',
-          'Next: seafood and raw shell eggs.',
-          'Next: whole cuts of pork and beef, like steaks and bacon.',
-          'Next: ground meat and sausage.',
-          'Bottom: raw chicken.',
-          'Everything covered, labeled, and at least 6 inches off the floor.'
+        { h: "Store in cook order", p: "Higher cook temp, lower shelf.", pts: [
+          "Top to bottom: ready to eat, seafood and eggs, whole cuts, ground meat, poultry.",
+          "Covered, labeled, and 6 inches off the floor."
         ] },
-        { h: 'Separate on the line', pts: [
-          'Raw protein and ready to eat food never share a board, knife, or towel without a wash, rinse, and sanitize between.',
-          'Use the boards and utensils your kitchen assigns to raw protein.',
-          'A utensil that touched raw egg or raw meat gets swapped before it touches finished food.',
-          'Egg shells go straight in the trash. Then wash and change gloves.'
+        { h: "Separate on the line", p: "Wash, rinse, and sanitize between.", pts: [
+          "Raw protein and ready to eat food never share a board, knife, or towel without a wash, rinse, and sanitize.",
+          "Swap any utensil that touched raw egg or raw meat.",
+          "Egg shells go straight in the trash. Then wash and change gloves."
         ] },
-        { h: 'Produce', pts: [
-          'Wash fruit and vegetables under running water before you cut them, even if you peel them.',
-          'Prep produce on a clean, sanitized board, never next to raw protein.'
-        ] },
-        { h: 'Towels and aprons', pts: [
-          'Wiping cloths live in a sanitizer bucket between uses.',
-          'Never wipe your hands on your apron, then touch ready to eat food.',
-          'Change an apron that touched raw meat.'
+        { h: "Produce, towels, and aprons", p: "The quiet carriers.", pts: [
+          "Wash produce before cutting, even if you peel it.",
+          "Wiping cloths live in sanitizer between uses.",
+          "Never wipe your hands on your apron. Change an apron that touched raw meat."
         ] }
+      ],
+      ref: [
+        { t: "Walk in shelves, top to bottom", list: "shelves", num: true }
       ],
       vs: { good: 'Raw chicken on the bottom shelf, covered and labeled.', bad: 'Raw chicken on the shelf above the cut fruit, dripping into it.' },
       follow: 'A walk through the walk in, shelf by shelf, and why each item sits where it does.',
@@ -932,44 +992,35 @@ window.FS = {
     },
     {
       id: 'allergy', icon: '🥜', title: 'Every Allergy, Every Time', tag: 'Allergens and cross contact', mins: 5,
-      why: 'A guest with a food allergy is trusting you with their health. When a guest names an allergy, it travels with the order every time.',
+      short: "Allergens", grp: "food",
+      why: "A guest with a food allergy is trusting you with their health. When a guest names an allergy, it travels with the order every time.",
+      rule: "Every allergy travels with the order. Never guess.",
       learn: [
-        { h: 'The Big 9', p: 'Nine foods cause most serious reactions. Know where they hide.', pts: [
-          'Milk: butter, cheese, cream, and many sauces.',
-          'Eggs: batters, baked goods, dressings, and aioli.',
-          'Wheat: bread, pasta, breading, batter, and most soy sauce.',
-          'Soy: soy sauce, tofu, and soy milk.',
-          'Fish: including anchovies in Caesar dressing and Worcestershire sauce.',
-          'Shellfish: shrimp, crab, and lobster.',
-          'Tree nuts: almonds, pecans, walnuts, cashews, and nut milks.',
-          'Peanuts: peanut butter, some sauces, and desserts.',
-          'Sesame: seeds, tahini, and many buns.'
+        { h: "The Big 9", p: "Know them, and know where they hide.", pts: [
+          "Milk, eggs, wheat, soy, fish, shellfish, tree nuts, peanuts, and sesame.",
+          "Hidden: anchovies in Caesar, wheat in soy sauce, nut milks, and tahini.",
+          "Gluten free on a menu does not mean zero contact in a shared kitchen."
         ] },
-        { h: 'Menu labels', pts: [
-          'Know what every label on your menu means, like GF or V.',
-          'Gluten free on a menu does not mean zero contact in a shared kitchen.',
-          'Never promise a guest an item is free of an allergen. Tell them what the kitchen does, and let a manager answer anything you are not sure of.'
+        { h: "Front of house", p: "Repeat it, ring it, say it.", pts: [
+          "Say: “Thank you for telling me. I’ll make sure that goes with your order.” Then repeat the allergy back.",
+          "Note it in the POS and tell the kitchen out loud.",
+          "Not sure? Ask a manager. Never guess, never promise.",
+          "Name the allergy as you set the plate down."
         ] },
-        { h: 'Front of house: the allergy path', pts: [
-          'Listen, thank them, and repeat the allergy back.',
-          'Ring it in the POS with the allergy noted, and tell the kitchen out loud.',
-          'Not sure what is in a dish? Ask a manager. Never guess.',
-          'At the table, name the allergy as you set the plate down.'
+        { h: "Back of house", p: "Stop cross contact.", pts: [
+          "Wash your hands and put on fresh gloves.",
+          "Clean pan, board, and utensils. Shared griddles and fryer oil carry allergens.",
+          "Keep the plate apart. Expo double checks it."
         ] },
-        { h: 'Back of house: stop cross contact', p: 'Cross contact is an allergen getting onto food that should not have it.', pts: [
-          'Wash your hands and put on fresh gloves.',
-          'Clean, sanitized pan, board, and utensils.',
-          'Shared griddles and fryer oil carry allergens. Use a clean, separate pan.',
-          'Keep the plate apart from the rest of the ticket.',
-          'Expo gives allergy orders extra eyes before they leave.'
-        ] },
-        { h: 'If a guest reacts', pts: [
-          'Get a manager right away.',
-          'Trouble breathing, swelling, or a guest reaching for an epinephrine pen: call 911.',
-          'Stay with the guest. Never send them to the restroom alone.'
+        { h: "If a guest reacts", p: "Manager, 911, stay with them.", pts: [
+          "Trouble breathing, swelling, or an epinephrine pen: call 911.",
+          "Stay with the guest. Never send them to the restroom alone."
         ] }
       ],
-      say: { t: '“Thank you for telling me. I’ll make sure that goes with your order.”', n: 'Then repeat the allergy back so they know you heard it.' },
+      ref: [
+        { t: "The Big 9", pills: "big9" },
+        { t: "The allergy path", list: ["Repeat it back", "Note it in the POS", "Tell the kitchen out loud", "Clean tools, fresh gloves", "Name it at the table"], num: true }
+      ],
       vs: { good: 'Repeats the allergy back, notes it in the POS, and tells the kitchen out loud.', bad: '“I think that should be fine,” and nothing on the ticket.' },
       follow: 'A practice allergy order rung in, called to the kitchen, built in a clean pan, and checked at expo.',
       check: [
@@ -988,42 +1039,28 @@ window.FS = {
     },
     {
       id: 'clean', icon: '🫧', title: 'Clean, Then Sanitize', tag: 'Sinks, chemicals, ice, pests', mins: 4,
-      why: 'Cleaning takes off what you can see. Sanitizing kills what you cannot. You need both, in that order.',
+      short: "Cleaning", grp: "food",
+      why: "Cleaning takes off what you can see. Sanitizing kills what you can’t. You need both, in that order.",
+      rule: "Clean, then sanitize. Ice is food.",
       learn: [
-        { h: 'The 3 compartment sink', pts: [
-          'Scrape first.',
-          'Sink 1, wash: hot water and detergent.',
-          'Sink 2, rinse: clean water.',
-          'Sink 3, sanitize: the right strength, for the time on the label.',
-          'Air dry. Never towel dry.'
+        { h: "The 3 compartment sink", p: "Scrape, wash, rinse, sanitize, air dry.", pts: [
+          "Wash in hot water and detergent. Rinse in clean water.",
+          "Sanitize at the right strength, for the time on the label.",
+          "Air dry. Never towel dry."
         ] },
-        { h: 'Sanitizer buckets', pts: [
-          'Mix to the range on the label and check it with a test strip.',
-          'Change it when it is dirty, cloudy, or tests low.',
-          'Towels live in the bucket between wipes.',
-          'Buckets sit below and away from food.'
+        { h: "Sanitizer and the dish machine", p: "Test it, change it, check it.", pts: [
+          "Mix to the label range and check it with a test strip. Change it when dirty or low.",
+          "Buckets sit below and away from food. Towels live in the bucket.",
+          "Check the dish machine reading at the start. Out of range? Tell a manager."
         ] },
-        { h: 'The dish area', pts: [
-          'Check the temperature or sanitizer reading on the dish machine when you start.',
-          'Out of range? Stop and tell a manager.',
-          'Kitchen knives are hand wash only.',
-          'Never overload a bus tub.'
-        ] },
-        { h: 'Chemicals', p: 'Read the Label covers this in full.', pts: [
-          'Every bottle labeled, stored below and away from food.',
-          'Never mix chemicals.',
-          'Wear the gloves or eye protection the label calls for.'
-        ] },
-        { h: 'Ice is food', pts: [
-          'Scoop with the ice scoop, handle up. Never a glass, a cup, or your hands.',
-          'The scoop lives outside the ice, in its holder.',
-          'Glass breaks near the ice bin: stop, empty it, clean it, and refill. Burn the ice.'
-        ] },
-        { h: 'Pests', pts: [
-          'Droppings, gnaw marks, or a live pest: tell a manager right away.',
-          'Back doors closed, food covered, floors swept.',
-          'Never spray anything yourself.'
+        { h: "Ice and pests", p: "Ice is food. Pests get reported.", pts: [
+          "Scoop with the ice scoop, handle up. Never a glass or your hands.",
+          "Glass breaks near ice: empty, clean, and refill the bin.",
+          "Droppings, gnaw marks, or a live pest: tell a manager right away."
         ] }
+      ],
+      ref: [
+        { t: "3 compartment sink", list: ["Scrape", "Wash: hot water and detergent", "Rinse: clean water", "Sanitize: right strength, right time", "Air dry"], num: true }
       ],
       vs: { good: 'Tests the bucket, it reads low, and mixes a fresh one.', bad: 'Wipes every table with the same gray rag from the first rush.' },
       follow: 'A 3 compartment sink setup, a sanitizer bucket test, and where the SDS book lives.',
@@ -1042,56 +1079,37 @@ window.FS = {
     },
     {
       id: 'chem', icon: '🧴', title: 'Read the Label', tag: 'Chemical safety and Hazard Communication', mins: 5,
-      why: 'The chemicals that keep a kitchen clean can burn skin, eyes, and lungs. You have the right to know what you work with and how to protect yourself.',
+      short: "Chemicals", grp: "people",
+      why: "Kitchen cleaners can burn skin, eyes, and lungs. You have the right to know what you work with and how to protect yourself.",
+      rule: "Read the label. Wear the gear it calls for. Never mix chemicals.",
       learn: [
-        { h: 'Your right to know', p: 'Hazard Communication is the safety standard that covers every chemical you use at work.', pts: [
-          'Your restaurant keeps a written hazard communication program and a list of every chemical on site.',
-          'Every chemical has a Safety Data Sheet, or SDS. They live in one spot you can reach on every shift.',
-          'You get this training before you use chemicals, and again when a new chemical hazard comes in.',
-          'You can ask to see any SDS, any time.'
+        { h: "Your right to know", p: "Every chemical has a Safety Data Sheet you can see.", pts: [
+          "Your restaurant keeps a list of every chemical and its Safety Data Sheet (SDS), reachable every shift.",
+          "You are trained before you use chemicals, and again when a new hazard comes in.",
+          "In Michigan, a Right to Know poster shows where the SDS are. A new or revised SDS gets a posted notice within 5 working days, up for 10."
         ] },
-        { h: 'Six parts on every label', p: 'Every manufacturer label tells you the same six things.', pts: [
-          'Product name: what it is.',
-          'Signal word: Danger means the more severe hazard. Warning means less severe.',
-          'Pictograms: red diamonds that show the hazard at a glance.',
-          'Hazard statements: what it can do to you, like “Causes severe skin burns and eye damage.”',
-          'Precautionary statements: how to stay safe, the gear to wear, and first aid.',
-          'Supplier name, address, and phone number.'
+        { h: "Labels", p: "Six parts. No label, no use.", pts: [
+          "Product name, signal word, pictograms, hazard statements, precautionary statements, and supplier.",
+          "Danger is more severe than Warning.",
+          "Every spray bottle and bucket gets labeled. Never use a food or drink container.",
+          "Mix at the dispenser. Never mix two chemicals."
         ] },
-        { h: 'Pictograms you will see in a kitchen', pts: [
-          'Corrosion: oven cleaner, degreaser, and dish machine detergent. Burns skin and eyes.',
-          'Exclamation mark: irritants, like many sanitizers and cleaners.',
-          'Flame: aerosols, chafing dish fuel, and alcohol based products.',
-          'Gas cylinder: CO2 tanks for soda and beer. Chain them so they cannot tip.'
+        { h: "Gear and the SDS", p: "Wear what the label says.", pts: [
+          "Chemical gloves for oven cleaner, degreaser, and dish chemicals.",
+          "Goggles when the label says so, and when you change dish machine chemicals.",
+          "SDS sections to know: 2 hazards, 4 first aid, 6 spills, 8 gear."
         ] },
-        { h: 'Spray bottles and buckets', p: 'Any chemical moved out of its original container gets its own label.', pts: [
-          'Label every spray bottle with the product name and its hazards, using the labels your restaurant provides.',
-          'No label? Do not use it. Tell a manager.',
-          'Never put a chemical in a food or drink container.',
-          'Use the dispenser to mix. Never eyeball it, and never mix two chemicals.'
-        ] },
-        { h: 'The SDS: where to look', p: 'Sixteen sections, same order every time. Know these four.', pts: [
-          'Section 2: the hazards.',
-          'Section 4: first aid.',
-          'Section 6: what to do with a spill.',
-          'Section 8: the protective gear to wear.'
-        ] },
-        { h: 'Protective gear: wear what the label says', pts: [
-          'Chemical gloves for oven cleaner, degreaser, and dish machine chemicals.',
-          'Goggles or a face shield when the label calls for eye protection, and when you change dish machine chemicals.',
-          'Never skip it because the job is quick.',
-          'Know where the gloves, goggles, and eyewash station are.'
-        ] },
-        { h: 'If it gets on you', pts: [
-          'Eyes: flush at the eyewash station for at least 15 minutes, holding your eyelids open. Then get a manager.',
-          'Skin: take off anything it soaked into and rinse with water. Check SDS Section 4.',
-          'Breathed it in: get to fresh air.',
-          'Tell a manager every time, and bring the SDS if you need medical care.'
-        ] },
-        { h: 'In Michigan', p: 'MIOSHA runs Hazard Communication here and adds a few rules.', pts: [
-          'A Right to Know poster shows where the SDS are kept.',
-          'When a new or revised SDS comes in, a notice goes up within 5 working days and stays up for 10 working days.'
+        { h: "If it gets on you", p: "Flush, rinse, fresh air, manager.", pts: [
+          "Eyes: eyewash for at least 15 minutes, eyelids open.",
+          "Skin: off with soaked clothing, rinse with water.",
+          "Breathed it in: get to fresh air.",
+          "Tell a manager. Bring the SDS if you need medical care."
         ] }
+      ],
+      ref: [
+        { t: "Six parts on every label", list: "label", num: true },
+        { t: "The SDS", rows: "sds" },
+        { t: "In Michigan", list: "mi" }
       ],
       vs: { good: 'Reads the label, puts on gloves and goggles, and mixes the degreaser at the dispenser.', bad: 'Pours oven cleaner into an old water bottle and works bare handed.' },
       follow: 'Where the SDS binder and written program live, one label read start to finish, and where the gloves, goggles, and eyewash station are.',
@@ -1112,44 +1130,35 @@ window.FS = {
     },
     {
       id: 'hot', icon: '☕', title: 'Every Pour Is Hot', tag: 'Hot beverage safety', mins: 4,
-      why: 'Fresh coffee and tea water are hot enough to burn skin in seconds. Every hot drink gets handled with caution.',
+      short: "Hot drinks", grp: "people",
+      why: "Fresh coffee and tea water can burn skin in seconds. Every hot drink gets handled with care, especially around kids.",
+      rule: "Pour at the table, away from the guest. Kids at the table? Carafe by the parents.",
       learn: [
-        { h: 'Children at the table', p: 'The standard, every table.', pts: [
-          'Never set hot drinks or hot plates in front of or within reach of children.',
-          'Young children at the table? Do not pour. Set the carafe next to the parents with their empty mugs.',
-          'Tell them: “I’m setting this here, away from little hands. Pour whenever you’re ready.”',
-          'A hot chocolate for a child goes to the adult first, so they decide when it is ready.'
+        { h: "The pour", p: "At the table, away from the guest.", pts: [
+          "Coffee is poured at the table. Never filled at the station.",
+          "Carafe by the handle, close to your body. Pour away from the guest.",
+          "Never pour into a mug a guest is holding. Ask them to slide it over.",
+          "Fill to a finger below the rim."
         ] },
-        { h: 'The pour', pts: [
-          'Coffee is always poured at the table. Never fill mugs at the station.',
-          'Hold the carafe by the handle, close to your body.',
-          'Pour away from the guest, at the table edge, clear of laps, plates, and phones.',
-          'Mug out of reach? Ask the guest to slide it over. Never reach across a guest.',
-          'Never pour into a mug a guest is holding.',
-          'Fill to a finger below the rim.'
+        { h: "Kids at the table", p: "You don’t pour. The carafe goes by the parents.", pts: [
+          "Nothing hot within reach of children.",
+          "Set the carafe next to the parents with their empty mugs.",
+          "Say: “I’m setting this here, away from little hands. Pour whenever you’re ready.”",
+          "A child’s hot chocolate goes to the adult first."
         ] },
-        { h: 'Moving with heat', pts: [
-          'Call “Hot behind” and “Hot coming through.”',
-          'Walk, never rush, with a full carafe or hot water.',
-          'Never carry hot drinks over a guest’s head or a high chair.',
-          'Set tea pots down with the handle toward the guest.'
+        { h: "Moving, to go, and the station", p: "Call it, lid it, wait for the drip.", pts: [
+          "Call “Hot behind.” Never carry hot drinks over a guest or a high chair.",
+          "To go: lid pressed down, sleeve on, a carrier for two or more.",
+          "Wait for the brewer to stop dripping before you pull the basket."
         ] },
-        { h: 'To go', pts: [
-          'Press the lid down all the way around the rim.',
-          'Sleeve every hot cup.',
-          'Two or more drinks go in a carrier. Never stack them.',
-          'Hand it off by the cup, not the lid.'
-        ] },
-        { h: 'At the coffee station', pts: [
-          'Wait until the brewer stops dripping before you pull the basket.',
-          'Keep hands clear of the hot water spout.',
-          'Wipe spills on the station and the floor right away.'
-        ] },
-        { h: 'If someone gets burned', pts: [
-          'Cool running water for at least 10 minutes. No ice, no butter.',
-          'Get a manager. Every burn gets reported, guest or teammate.',
-          'For a guest, offer a cool, damp towel and let the manager take it from there.'
+        { h: "If someone gets burned", p: "Cool water and a manager.", pts: [
+          "Cool running water for at least 10 minutes. No ice, no butter.",
+          "A guest gets a cool, damp towel and the manager. Every burn gets reported."
         ] }
+      ],
+      ref: [
+        { t: "The pour", list: ["At the table, never at the station", "Away from the guest", "Never into a mug a guest is holding", "Kids at the table: carafe by the parents. You don’t pour."] },
+        { t: "To go", list: ["Lid pressed down all the way", "Sleeve on", "Carrier for two or more", "Hand it off by the cup"], num: true }
       ],
       vs: { good: 'Sets the carafe by the parents with their empty mugs. “I’m setting this here, away from little hands. Pour whenever you’re ready.”', bad: 'Fills mugs at the station and carries them full to the table, past the toddler.' },
       follow: 'A full coffee service at a table, a table with young children, and a to go hot drink hand off.',
@@ -1168,38 +1177,35 @@ window.FS = {
     },
     {
       id: 'burns', icon: '🔥', title: 'Heat Is Everywhere', tag: 'Kitchen burns and grease fires', mins: 4,
-      why: 'Fryers, flattops, ovens, and steam are on every line. Respect the heat and it never gets you.',
+      short: "Burns and fire", grp: "people",
+      why: "Fryers, flattops, ovens, and steam are on every line. Respect the heat and it never gets you.",
+      rule: "Never water on a grease fire.",
       learn: [
-        { h: 'Hot surfaces and pans', pts: [
-          'Dry towels or oven mitts only. A wet towel turns to steam in your hand.',
-          'Turn handles in, away from the edge of the stove and the walkway.',
-          'Pan fresh out of the oven? Drape a dry towel over the handle so everyone knows it is hot.',
-          'Call “Hot behind” every time you move with heat.'
+        { h: "Hot pans and steam", p: "Dry towels, handles in, lids away.", pts: [
+          "Dry towels or mitts only. A wet towel turns to steam.",
+          "Handles turned in. A towel over any handle fresh from the oven.",
+          "Lift lids away from your face. Stand back from dish machines and steamers.",
+          "Call “Hot behind” every time you move with heat."
         ] },
-        { h: 'Steam', pts: [
-          'Lift lids away from you so the steam rolls away from your face.',
-          'Stand back when you open the dish machine, a steamer, or a combi oven.',
-          'Steam table water burns too. Drain and refill with care.'
+        { h: "The fryer", p: "Water and oil never meet.", pts: [
+          "Shake off ice and pat food dry.",
+          "Lower baskets slowly. Never drop food in by hand.",
+          "Never move or filter oil until it has cooled and you are trained."
         ] },
-        { h: 'The fryer', pts: [
-          'Water and hot oil never meet. Shake off ice and pat food dry.',
-          'Lower baskets slowly. Never drop food in by hand.',
-          'Never move, filter, or change oil until it has cooled and you are trained on the procedure.',
-          'Never lean over the fryer or reach across it.'
+        { h: "Grease fire", p: "Lid it. Never water.", pts: [
+          "Shut off the heat if it is safe.",
+          "Small fire: slide a lid or sheet pan over it.",
+          "Bigger: pull the hood system or use the Class K extinguisher. Get everyone out and call 911."
         ] },
-        { h: 'Grease fire', p: 'Never use water on a grease fire.', pts: [
-          'Shut off the heat if you can do it safely.',
-          'Small pan fire: slide a lid or sheet pan over it.',
-          'Bigger than that: pull the hood suppression system or use the Class K extinguisher, and get everyone out.',
-          'Call 911 and tell a manager.'
-        ] },
-        { h: 'Treat a burn', pts: [
-          'Cool running water for at least 10 minutes. No ice, butter, or ointment.',
-          'Take off rings or a watch near the burn before it swells.',
-          'Never pop a blister. Cover it loosely with a clean dressing.',
-          'Get medical care for a burn larger than 3 inches, any burn on the face, hands, feet, or groin, and any chemical or electrical burn.',
-          'Tell a manager every time.'
+        { h: "Treat a burn", p: "Cool water for 10 minutes, then a manager.", pts: [
+          "Cool running water for at least 10 minutes. No ice, butter, or ointment.",
+          "Rings and watch off before it swells. Never pop a blister.",
+          "Medical care for large burns, burns on the face, hands, feet, or groin, and chemical or electrical burns."
         ] }
+      ],
+      ref: [
+        { t: "Grease fire", list: "fire", num: true },
+        { t: "Burn first aid", list: ["Cool running water, 10 minutes or more", "Rings and watch off", "Cover loosely, never pop a blister", "Tell a manager"], num: true }
       ],
       vs: { good: 'Pulls a sheet pan, drapes a dry towel on the edge, and calls “Hot behind” on the way to the pass.', bad: 'Grabs the pan with a damp towel and sets it where the next cook grabs it bare handed.' },
       follow: 'A safe fryer basket drop, a lid lifted away from the face, where the Class K extinguisher and hood pull station are, and the burn first aid steps.',
@@ -1220,41 +1226,34 @@ window.FS = {
     },
     {
       id: 'knife', icon: '🔪', title: 'Respect the Edge', tag: 'Knife safety', mins: 4,
-      why: 'Most kitchen cuts happen in a hurry. Slow, steady hands with a sharp knife are faster than a trip to urgent care.',
+      short: "Knives", grp: "people",
+      why: "Most kitchen cuts happen in a hurry. A sharp knife, a steady hand, and a cutting glove beat a trip to urgent care.",
+      rule: "Cutting glove on for prep. A falling knife has no handle.",
       learn: [
-        { h: 'A sharp knife is a safe knife', pts: [
-          'Dull knives slip. Tell a manager when a knife will not cut clean.',
-          'Use the right knife for the job. Never use a knife to open boxes or cans.'
+        { h: "Cutting", p: "Glove, board, claw grip.", pts: [
+          "Cutting glove on for prep and long cutting sessions. A single use glove goes over it for ready to eat food.",
+          "Board on a damp towel so it can’t slide.",
+          "Claw grip, eyes on the blade, cut away from you.",
+          "Dull knives slip. Report them. Open boxes with a box cutter, never a knife."
         ] },
-        { h: 'Cutting', pts: [
-          'Cutting glove on for prep and long cutting sessions. A single use glove goes over it for ready to eat food.',
-          'Board on a damp towel or mat so it cannot slide.',
-          'Claw grip: fingertips tucked, knuckles guide the blade.',
-          'Eyes on the blade. Talk later.',
-          'Cut away from your body.',
-          'Citrus and garnish are cut on a board, never in your hand.'
+        { h: "Moving with a knife", p: "Point down, call it out, never hand it over.", pts: [
+          "Point down, edge back, at your side. Call “Sharp behind.”",
+          "Set it down for a teammate to pick up.",
+          "A falling knife has no handle. Step back."
         ] },
-        { h: 'Moving with a knife', pts: [
-          'Carry it point down, edge back, at your side.',
-          'Call “Knife” or “Sharp behind.”',
-          'Never hand a knife to someone. Set it down and let them pick it up.',
-          'A falling knife has no handle. Step back and let it fall.'
+        { h: "Cleaning and storing", p: "Hand wash, one at a time.", pts: [
+          "Hand wash only. Never in the dish pit or a sink of soapy water.",
+          "Wipe from the spine, edge away from you.",
+          "Store it in the rack or a guard. Slicers: guard on, unplugged to clean."
         ] },
-        { h: 'Cleaning and storing', pts: [
-          'Kitchen knives are hand wash only. Never drop one in the dish area or a sink of soapy water.',
-          'Wash one at a time, edge away from you, wiping from the spine.',
-          'Store it in the rack or a guard, never loose in a drawer.',
-          'Set it down flat, away from the counter edge.'
-        ] },
-        { h: 'Box cutters and slicers', pts: [
-          'Retract the box cutter blade after every cut.',
-          'Slicers and mandolines: guard on, cutting glove on, unplugged before cleaning.'
-        ] },
-        { h: 'If you get cut', pts: [
-          'Pressure with a clean towel, then tell a manager.',
-          'Bandage plus a glove before you go back to work.',
-          'Food with blood on it is thrown out. Surfaces get cleaned and sanitized.'
+        { h: "If you get cut", p: "Pressure, manager, bandage and glove.", pts: [
+          "Pressure with a clean towel, then tell a manager.",
+          "Bandage plus a glove before you go back to work.",
+          "Food with blood on it is thrown out. Clean and sanitize the surface."
         ] }
+      ],
+      ref: [
+        { t: "Knife rules", list: ["Cutting glove for prep", "Board on a damp towel", "Claw grip, eyes on the blade", "Point down, call “Sharp behind”", "Set it down, never hand it over", "Falling knife? Step back", "Hand wash only"] }
       ],
       vs: { good: 'Walks to the dish area, knife at their side, point down: “Sharp behind.”', bad: 'Drops the knife into a sink full of soapy water and walks away.' },
       follow: 'The claw grip with a cutting glove, a safe carry with a call out, and a hand wash of a kitchen knife.',
@@ -1272,52 +1271,36 @@ window.FS = {
     },
     {
       id: 'floors', icon: '🥾', title: 'Every Step Counts', tag: 'Slips, trips, falls, and shoes', mins: 5,
-      why: 'Slips and falls are among the most common restaurant injuries, and almost every one can be prevented. It starts with your shoes.',
+      short: "Slips and falls", grp: "people",
+      why: "Slips and falls are among the most common restaurant injuries. Almost all of them can be prevented, and it starts with your shoes.",
+      rule: "No slip resistant shoes, no shift.",
       learn: [
-        { h: 'No slip resistant shoes, no shift', p: 'Slip resistant shoes are required every shift, front and back of house.', pts: [
-          'Look for a slip resistant label and a soft rubber sole with deep tread.',
-          'Usable means the tread is not worn smooth, the sole is not split or peeling, and nothing has holes.',
-          'Closed toe and closed heel, laced or strapped so they cannot slide off.',
-          'Clean grease and food out of the tread. A clogged sole is a smooth sole.',
-          'Flip them over every week. Worn flat at the ball or heel? Replace them before your next shift.',
-          'No usable slip resistant shoes means no shift until you have them. Talk to your manager.'
+        { h: "Your shoes", p: "Slip resistant and in good shape, every shift.", pts: [
+          "Slip resistant label, soft rubber sole, deep tread.",
+          "Closed toe and heel, laced or strapped.",
+          "Flip them over every week. Worn smooth? Replace them before your next shift.",
+          "No usable shoes, no shift."
         ] },
-        { h: 'See it, own it', p: 'Whoever sees a spill owns it.', pts: [
-          'Block it so nobody walks through.',
-          'Put out a wet floor sign.',
-          'Clean it and dry it.',
-          'The sign stays until the floor is dry.'
+        { h: "Spills", p: "Whoever sees it owns it.", pts: [
+          "Block it, sign it, clean it, dry it.",
+          "The sign stays until the floor is dry."
         ] },
-        { h: 'Walking', pts: [
-          'Walk. Never run, even in the weeds.',
-          'Use the call outs: “Behind,” “Corner,” “Hot,” and “Sharp.”',
-          'Carry only what you can see over.'
+        { h: "Moving safely", p: "Walk, call it out, keep paths clear.", pts: [
+          "Walk. Never run, even in the weeds.",
+          "Call out “Behind,” “Corner,” “Hot,” and “Sharp.”",
+          "Nothing in walkways. Mats lie flat. Step stool, never a crate or bucket.",
+          "Trays balanced at your shoulder. Never overload a bus tub."
         ] },
-        { h: 'Clear paths', pts: [
-          'No boxes, bus tubs, or high chairs in walkways.',
-          'Mats lie flat. Report curled or torn edges.',
-          'Cords stay out of walkways.',
-          'Use a step stool or ladder, never a chair, a crate, or a bucket.'
-        ] },
-        { h: 'Weather', p: 'Rain and snow walk in on every shoe.', pts: [
-          'Entry mats down, and the entry mopped and signed when it is wet.',
-          'Sidewalks and entryways shoveled and salted.',
-          'Watch the walk in freezer floor for ice.'
-        ] },
-        { h: 'Broken glass', pts: [
-          'Stop and warn the people around you.',
-          'Sweep with a broom and dustpan, never your hands. Pick up tiny pieces with a damp paper towel.',
-          'Broken glass goes in the marked glass bin. Never the lined trash.',
-          'Glass near food or ice: that food and ice are thrown out.'
-        ] },
-        { h: 'Carry', pts: [
-          'Trays: weight in the center, carried at your shoulder.',
-          'Never overload a bus tub. Overloaded tubs get dropped.',
-          'Lift Smart covers heavy lifting in full.'
-        ] },
-        { h: 'Report every injury', pts: [
-          'Tell the manager on duty right away, no matter how small. Guest or teammate.'
+        { h: "Glass, weather, and injuries", p: "The things that catch people off guard.", pts: [
+          "Broken glass: broom, dustpan, and the glass bin. Food or ice nearby is thrown out.",
+          "Wet weather: entry mats down, entry mopped and signed.",
+          "Report every injury to the manager, no matter how small."
         ] }
+      ],
+      ref: [
+        { t: "Shoe check", list: ["Slip resistant label", "Deep tread, not worn smooth", "Closed toe and heel", "Tread clean of grease"] },
+        { t: "Spill", list: ["Block it", "Sign it", "Clean it", "Dry it", "Pull the sign when it is dry"], num: true },
+        { t: "Call outs", rows: "callouts" }
       ],
       vs: { good: 'Sees a puddle by the coffee station, drops a sign, mops it, and pulls the sign once it is dry.', bad: 'Steps around it. Someone else will get it.' },
       follow: 'A shoe check, tread up. Then where the wet floor signs, mop, broom, dustpan, and glass bin live, and one spill from sign to dry.',
@@ -1338,55 +1321,38 @@ window.FS = {
     },
     {
       id: 'guests', icon: '🧍', title: 'Watch Their Step', tag: 'Guest slips and falls', mins: 5,
-      why: 'A guest who falls can get badly hurt, and falls are one of the most common injury claims a restaurant faces. Almost every one can be prevented. What you do before a fall, and right after one, protects the guest and the restaurant.',
+      short: "Guest falls", grp: "people",
+      why: "Guests don’t watch the floor, so you do. A fall can hurt a guest badly, and it is one of the most common claims a restaurant faces.",
+      rule: "Guest down? Stay with them, get the manager, facts only.",
       learn: [
-        { h: 'Guests don’t watch the floor', p: 'They are looking at menus, phones, their kids, and each other. You watch the floor for them.', pts: [
-          'Eyes down every time you cross your section: spilled drinks, ice, dropped food, sugar packets, straw wrappers.',
-          'Dropped ice is a fall waiting to happen. Pick it up now.',
-          'Restrooms get checked on a schedule. Water on tile is one of the top spots for guest falls.',
-          'Give the entry, the host stand, and the path to the restrooms extra attention.'
+        { h: "Watch the floor for them", p: "Spot it, then fix it or flag it.", pts: [
+          "Eyes down every time you cross your section. Dropped ice gets picked up now.",
+          "Restrooms get checked on schedule. Wet tile is a top spot for falls.",
+          "Can’t fix it? Block it, sign it, and tell a manager.",
+          "Watch for running kids, bags in the aisle, guests with canes, and wet entries."
         ] },
-        { h: 'Fix it or flag it', p: 'After a fall, the first questions are: did we know about it, should we have known, and what did we do about it?', pts: [
-          'Fix it now if you can.',
-          'Can’t fix it? Block it, sign it, and tell a manager right away.',
-          'Never walk past a spill to finish a task.',
-          'Report what you can’t fix: a loose tile, a wobbly chair, a lifted mat, a cracked step, a burnt out light.'
+        { h: "Logs tell the truth", p: "Write it down when you do it.", pts: [
+          "Initial the check when you do it.",
+          "Missed one? Do it now and write the real time.",
+          "Never fill in a check you did not do."
         ] },
-        { h: 'Watch for', pts: [
-          'Kids running between tables. Ask the parents, kindly, to help keep them seated.',
-          'Bags, coats, high chairs, and boosters left in the aisle.',
-          'Guests with a cane, a walker, or a slow step. Offer an arm or a table closer to the door.',
-          'Weather days: a wet entry, wet shoes, and salt and slush tracked in.',
-          'Outside: ice, snow, and dark spots on the walk or in the lot. Tell a manager.'
+        { h: "If a guest falls", p: "Care first. Facts second.", pts: [
+          "Go to them and stay with them. Don’t pull them up or move them.",
+          "Hurt badly, or hit their head? Call 911.",
+          "Get the manager and keep other guests clear.",
+          "Say: “Are you okay? Stay right here. I’m getting my manager.”",
+          "Never guess what happened, admit fault, promise to pay, or blame the guest."
         ] },
-        { h: 'Logs tell the truth', p: 'Floor and restroom checks get written down when they happen.', pts: [
-          'Initial the log when you do the check. Not before, not later.',
-          'Missed one? Do it now and write the real time.',
-          'Never fill in a check you did not do.',
-          'Found a hazard? Write what you found and what you did about it.'
-        ] },
-        { h: 'If a guest falls', p: 'Care first. Facts second.', pts: [
-          'Go to them right away. Stay calm, and stay with them.',
-          'Ask if they are hurt. Don’t pull them up or move them. Let them get up when they are ready.',
-          'Hurt badly, or hit their head? Call 911.',
-          'Get the manager on duty right away.',
-          'Keep other guests clear of the spot.'
-        ] },
-        { h: 'What you say', p: 'Show you care. Never guess about what happened or who is at fault.', pts: [
-          'Say: “Are you okay? Stay right here. I’m getting my manager.”',
-          'Never say: “That floor has been wet all morning,” “That’s our fault,” or “We’ll pay for it.”',
-          'Never blame the guest.',
-          'Only the manager talks about bills, insurance, or comps.',
-          'Don’t post about it, share photos, or talk about it with other guests.'
-        ] },
-        { h: 'The manager documents it', p: 'Same shift, every time. Even when the guest says they are fine.', pts: [
-          'Photos of the spot, the floor, the signs, and the lighting. Before cleanup, if it is safe.',
-          'The incident report, with what happened in the guest’s own words.',
-          'Names and phone numbers of witnesses, and every team member on shift.',
-          'Camera footage saved before it records over.',
-          'Anything involved, like a broken chair, kept until the manager says otherwise.',
-          'Your part: tell the manager exactly what you saw. Facts only.'
+        { h: "After the fall", p: "The manager documents it the same shift.", pts: [
+          "Photos, the incident report in the guest’s words, witness names, and everyone on shift.",
+          "Camera footage saved. Anything involved, like a broken chair, kept.",
+          "Your part: tell the manager exactly what you saw. Facts only. No posts."
         ] }
+      ],
+      ref: [
+        { t: "If a guest falls", list: "guestfall", num: true },
+        { t: "What to say", list: ["Say: “Are you okay? Stay right here. I’m getting my manager.”", "Never say: “That floor’s been wet,” “That’s our fault,” or “We’ll pay for it.”"] },
+        { t: "The manager saves", list: "incident" }
       ],
       vs: { good: '“Are you okay? Stay right here. I’m getting my manager.”', bad: '“Oh no, that floor’s been wet all morning. Sorry, that’s on us.”' },
       follow: 'A walk through your section and the restrooms with your eyes on the floor, where the incident report form lives, and exactly what you would say and do if a guest fell in front of you.',
@@ -1405,42 +1371,31 @@ window.FS = {
     },
     {
       id: 'lift', icon: '📦', title: 'Lift Smart', tag: 'Heavy lifting and carrying', mins: 5,
-      why: 'Back injuries come from lifting too much, lifting wrong, or twisting while you lift. A hurt back can take you off the schedule for weeks. Every case, stock pot, ice bucket, and bus tub counts.',
+      short: "Lifting", grp: "people",
+      why: "Back injuries come from lifting too much, lifting wrong, or twisting. A hurt back can take you off the schedule for weeks.",
+      rule: "Over 50 pounds or awkward? Team lift or a cart.",
       learn: [
-        { h: 'Size it up first', p: 'Before you lift, feel the weight and plan the path.', pts: [
-          'Tip a corner to feel the weight, and check the case for the weight.',
-          'Clear the path, and know where it is going before you pick it up.',
-          'Over 50 pounds, or awkward at any weight? Team lift, or use a dolly or cart. Your restaurant may set a lower limit.',
-          'Ask for help. Nobody gets points for lifting alone.'
+        { h: "Size it up", p: "Feel the weight, plan the path.", pts: [
+          "Tip a corner and check the case weight. Clear the path first.",
+          "Over 50 pounds, or awkward at any weight? Team lift, dolly, or cart. Your restaurant may set a lower limit."
         ] },
-        { h: 'The lift', pts: [
-          'Feet shoulder width apart, close to the load.',
-          'Bend your knees and hips, not your back. Back straight, chest up.',
-          'Firm grip with both hands.',
-          'Lift with your legs, smooth and steady. No jerking.',
-          'Keep it close, between your knees and your shoulders.',
-          'Turn with your feet. Never twist your back.'
+        { h: "The lift", p: "Legs, not back. Turn with your feet.", pts: [
+          "Feet wide, close to the load.",
+          "Bend your knees and hips, back straight, firm grip.",
+          "Lift with your legs, load close. Turn with your feet, never twist.",
+          "Team lift: one leader counts, “Ready, lift.”"
         ] },
-        { h: 'Team lift', pts: [
-          'One person leads and calls the count: “Ready, lift.”',
-          'Lift together, walk together, set it down together.'
+        { h: "Where heavy goes", p: "Between your knees and shoulders.", pts: [
+          "Heavy on the middle shelves, light up high. Nothing heavy overhead or from a step stool.",
+          "Push carts, don’t pull. Two trips beat one injury.",
+          "Hot stock pots and fryer oil: let it cool, ladle it down, or get help. Never carry hot oil in a bucket."
         ] },
-        { h: 'Where heavy goes', p: 'Heavy lives between your knees and your shoulders.', pts: [
-          'Heavy cases go on the middle shelves. Light items go up high.',
-          'Never lift anything heavy over your head, and never from a step stool.',
-          'Break big loads down. Two trips beat one injury.',
-          'Push carts, don’t pull them, and keep them light enough to stop.'
-        ] },
-        { h: 'Kitchen heavy hitters', pts: [
-          'Stock pots: never carry a full, hot pot. Ladle it down or get help.',
-          'Fryer oil: let it cool, and use the oil caddy or filter system. Never carry hot oil in a bucket.',
-          'Ice buckets, bus tubs, and trash: fill them to what you can carry with good form, not to the top.',
-          'Deliveries: dolly the heavy cases. Don’t carry a stack you can’t see over.'
-        ] },
-        { h: 'Listen to your body', pts: [
-          'Warm up before a big delivery or a heavy prep day.',
-          'Pain, a pinch, or numbness? Stop and tell the manager. Every strain gets reported, even small ones.'
+        { h: "Report it", p: "Every strain, even small ones.", pts: [
+          "Pain, a pinch, or numbness? Stop and tell the manager."
         ] }
+      ],
+      ref: [
+        { t: "The lift", list: "lift", num: true }
       ],
       vs: { good: 'Tips the case to feel the weight, calls a partner over, and counts it: “Ready, lift.”', bad: 'Bends at the waist, yanks the case off the floor, and twists to the shelf.' },
       follow: 'A case from the floor to a shelf, a team lift with a count, and where the dolly and carts live.',
@@ -1542,316 +1497,164 @@ window.FS.lessons = ['floors', 'guests', 'knife', 'burns', 'hot', 'chem', 'lift'
    pick with "from" reuses that lesson's quick check question. */
 window.REELS = {
   guests: [
-    { k: 'big', e: '🧍', t: 'Guests don’t watch the floor. You do.', s: 'They’re looking at menus, phones, and their kids. Every spill in the dining room is yours to catch.' },
-    { k: 'reveal', q: 'Where do a lot of guest falls happen?', a: 'The restroom.', s: 'Water on tile, and nobody watching. Restrooms get checked on a schedule and logged.' },
-    { k: 'spot', t: 'Tap every fall waiting to happen', tiles: [
-      { e: '🧊', t: 'Ice cubes under the drink station', bad: true }, { e: '⚠️', t: 'Wet floor sign by the freshly mopped entry' },
-      { e: '🎒', t: 'A backpack in the aisle', bad: true }, { e: '🏃', t: 'Kids racing between tables', bad: true },
-      { e: '🟫', t: 'Entry mat lying flat and dry' }, { e: '💡', t: 'A burnt out light by the steps', bad: true },
-      { e: '🚻', t: 'Restroom floor wet, nobody told', bad: true }, { e: '🪑', t: 'High chair tucked in at the end of the table' }
-    ] },
-    { k: 'big', e: '🛑', t: 'Fix it or flag it.', s: 'After a fall, the first questions are: did we know, should we have known, and what did we do? Can’t fix it? Block it, sign it, tell a manager.' },
-    { k: 'pick', from: 0 },
-    { k: 'order', t: 'Guest down. Tap it in order.', items: ['Go to them and stay with them', 'Ask if they’re hurt. Don’t move them', 'Get the manager on duty', 'Keep other guests clear', 'Tell the manager what you saw. Facts only'] },
-    { k: 'big', e: '🤝', t: 'Care first. Facts second.', s: 'Show you care. Never guess about what happened or who is at fault.' },
-    { k: 'sayit', t: '“Are you okay? Stay right here. I’m getting my manager.”', s: 'Calm, kind, and nothing you would have to take back.' },
-    { k: 'swipe', t: 'Say it, or never say it?', l: 'Never say', r: 'Say it', items: [
-      { t: '“Are you hurt? Let me get my manager.”', r: true },
-      { t: '“That floor’s been wet all morning.”', r: false, why: 'Never guess about the floor. Facts go to the manager.' },
-      { t: '“That’s on us. We’ll pay for everything.”', r: false, why: 'Only the manager talks about bills, insurance, or comps.' },
-      { t: '“Take your time. Get up when you’re ready.”', r: true },
-      { t: '“You should watch where you’re walking.”', r: false, why: 'Never blame the guest.' }
-    ] },
-    { k: 'pick', from: 1 },
-    { k: 'big', e: '📋', t: 'Logs tell the truth.', s: 'Initial a floor or restroom check when you do it. Missed one? Do it now and write the real time.' },
-    { k: 'pick', from: 2 },
-    { k: 'list', t: 'The manager documents it. Same shift, every time.', items: ['Photos of the spot, before cleanup if it’s safe', 'The incident report, in the guest’s own words', 'Witness names, and everyone on shift', 'Camera footage saved before it records over', 'Anything involved kept, like a broken chair'] },
-    { k: 'pick', from: 3 },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Stepping over dropped ice to drop a check.', r: false, why: 'Pick it up now. Ice is a fall waiting to happen.' },
-      { t: 'Asking parents, kindly, to keep running kids seated.', r: true },
-      { t: 'Offering an arm to a guest with a cane on a wet day.', r: true },
-      { t: 'Posting about a guest’s fall on social media.', r: false, why: 'Never. Only the manager talks about it.' },
-      { t: 'Telling a manager about a wobbly chair you can’t fix.', r: true }
-    ] },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"reveal","q":"Where do a lot of guest falls happen?","a":"The restroom.","s":"Water on tile, and nobody watching. Restrooms get checked on a schedule and logged."},
+    {"k":"spot","t":"Tap every fall waiting to happen","tiles":[{"e":"🧊","t":"Ice cubes under the drink station","bad":true},{"e":"⚠️","t":"Wet floor sign by the freshly mopped entry"},{"e":"🎒","t":"A backpack in the aisle","bad":true},{"e":"🏃","t":"Kids racing between tables","bad":true},{"e":"🟫","t":"Entry mat lying flat and dry"},{"e":"💡","t":"A burnt out light by the steps","bad":true},{"e":"🚻","t":"Restroom floor wet, nobody told","bad":true},{"e":"🪑","t":"High chair tucked in at the end of the table"}]},
+    {"k":"big","e":"🛑","t":"Fix it or flag it.","s":"After a fall, the first questions are: did we know, should we have known, and what did we do? Can’t fix it? Block it, sign it, tell a manager."},
+    {"k":"pick","from":0},
+    {"k":"order","t":"Guest down. Tap it in order.","items":["Go to them and stay with them","Ask if they’re hurt. Don’t move them","Get the manager on duty","Keep other guests clear","Tell the manager what you saw. Facts only"]},
+    {"k":"sayit","t":"“Are you okay? Stay right here. I’m getting my manager.”","s":"Calm, kind, and nothing you would have to take back."},
+    {"k":"swipe","t":"Say it, or never say it?","l":"Never say","r":"Say it","items":[{"t":"“Are you hurt? Let me get my manager.”","r":true},{"t":"“That floor’s been wet all morning.”","r":false,"why":"Never guess about the floor. Facts go to the manager."},{"t":"“That’s on us. We’ll pay for everything.”","r":false,"why":"Only the manager talks about bills, insurance, or comps."},{"t":"“Take your time. Get up when you’re ready.”","r":true},{"t":"“You should watch where you’re walking.”","r":false,"why":"Never blame the guest."}]},
+    {"k":"pick","from":1},
+    {"k":"pick","from":2},
+    {"k":"list","t":"The manager documents it. Same shift, every time.","items":["Photos of the spot, before cleanup if it’s safe","The incident report, in the guest’s own words","Witness names, and everyone on shift","Camera footage saved before it records over","Anything involved kept, like a broken chair"]},
+    {"k":"pick","from":3},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   lift: [
-    { k: 'big', e: '📦', t: 'Your back has to last your whole career.', s: 'Lift too much, lift wrong, or twist while you lift, and it can take you off the schedule for weeks.' },
-    { k: 'reveal', q: 'Guess. The most one person should lift alone, in a perfect lift?', a: '51 pounds.', s: 'That’s the NIOSH limit, and only for a perfect lift. Lifting from the floor, reaching, or twisting drops it fast. Over 50 or awkward? Team lift or a cart.' },
-    { k: 'order', t: 'The lift. Tap it in order.', items: ['Size it up and clear the path', 'Feet wide, close to the load', 'Bend knees and hips, back straight', 'Firm grip, load close', 'Lift with your legs', 'Turn with your feet'] },
-    { k: 'pick', from: 0 },
-    { k: 'spot', t: 'Tap every bad lift', tiles: [
-      { e: '🙇', t: 'Bent at the waist, legs straight', bad: true }, { e: '🏋️', t: 'Knees bent, back straight, load close' },
-      { e: '🔄', t: 'Twisting to set a case on the shelf', bad: true }, { e: '🛒', t: 'Dolly for a stack of cases' },
-      { e: '🪜', t: 'Carrying a heavy case up a step stool', bad: true }, { e: '🙆', t: 'A case held out at arm’s length', bad: true }
-    ] },
-    { k: 'pick', from: 1 },
-    { k: 'big', e: '🤝', t: 'Over 50 pounds or awkward? Team lift.', s: 'Or grab a dolly or a cart. Nobody gets points for lifting alone.' },
-    { k: 'sayit', t: '“Ready, lift.”', s: 'One leader calls the count. Lift together, walk together, set it down together.' },
-    { k: 'pick', from: 2 },
-    { k: 'big', e: '🗄️', t: 'Heavy lives in the middle.', s: 'Between your knees and your shoulders. Light items up high. Nothing heavy over your head.' },
-    { k: 'pick', from: 3 },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Carrying a full, hot stock pot across the kitchen.', r: false, why: 'Ladle it down or get help.' },
-      { t: 'Pushing the cart instead of pulling it.', r: true },
-      { t: 'Filling the ice bucket to the brim.', r: false, why: 'Fill it to what you can carry with good form.' },
-      { t: 'Two trips instead of one overloaded one.', r: true },
-      { t: 'Telling a manager about a back twinge after the delivery.', r: true }
-    ] },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"reveal","q":"Guess. The most one person should lift alone, in a perfect lift?","a":"51 pounds.","s":"That’s the NIOSH limit, and only for a perfect lift. Lifting from the floor, reaching, or twisting drops it fast. Over 50 or awkward? Team lift or a cart."},
+    {"k":"order","t":"The lift. Tap it in order.","items":["Size it up and clear the path","Feet wide, close to the load","Bend knees and hips, back straight","Firm grip, load close","Lift with your legs","Turn with your feet"]},
+    {"k":"pick","from":0},
+    {"k":"spot","t":"Tap every bad lift","tiles":[{"e":"🙇","t":"Bent at the waist, legs straight","bad":true},{"e":"🏋️","t":"Knees bent, back straight, load close"},{"e":"🔄","t":"Twisting to set a case on the shelf","bad":true},{"e":"🛒","t":"Dolly for a stack of cases"},{"e":"🪜","t":"Carrying a heavy case up a step stool","bad":true},{"e":"🙆","t":"A case held out at arm’s length","bad":true}]},
+    {"k":"pick","from":1},
+    {"k":"big","e":"🤝","t":"Over 50 pounds or awkward? Team lift.","s":"Or grab a dolly or a cart. Nobody gets points for lifting alone."},
+    {"k":"sayit","t":"“Ready, lift.”","s":"One leader calls the count. Lift together, walk together, set it down together."},
+    {"k":"pick","from":2},
+    {"k":"pick","from":3},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Carrying a full, hot stock pot across the kitchen.","r":false,"why":"Ladle it down or get help."},{"t":"Pushing the cart instead of pulling it.","r":true},{"t":"Filling the ice bucket to the brim.","r":false,"why":"Fill it to what you can carry with good form."},{"t":"Two trips instead of one overloaded one.","r":true},{"t":"Telling a manager about a back twinge after the delivery.","r":true}]},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   chem: [
-    { k: 'big', e: '🧴', t: 'Cleaners clean. They also burn.', s: 'Skin, eyes, and lungs. Read the label every time.' },
-    { k: 'reveal', q: 'You have the right to know what?', a: 'Every chemical you work with.', s: 'What it is, how it can hurt you, and how to protect yourself. Ask to see any SDS, any time.' },
-    { k: 'list', t: 'Every label has six parts', items: ['Product name', 'Signal word: Danger or Warning', 'Pictograms: the red diamonds', 'Hazard statements: what it does to you', 'Precautionary statements: how to stay safe', 'Supplier name and phone'] },
-    { k: 'pick', from: 0 },
-    { k: 'spot', t: 'Tap every chemical breaking the rules', tiles: [
-      { e: '🧴', t: 'Spray bottle with no label', bad: true }, { e: '🏷️', t: 'Spray bottle labeled with name and hazards' },
-      { e: '🥤', t: 'Degreaser poured into a water bottle', bad: true }, { e: '🪣', t: 'Sanitizer bucket stored under the prep table' },
-      { e: '🧪', t: 'Two cleaners mixed in one bucket', bad: true }, { e: '🍽️', t: 'Oven cleaner on the shelf above clean plates', bad: true }
-    ] },
-    { k: 'big', e: '🏷️', t: 'No label, no use. Chemicals too.', s: 'Every spray bottle and bucket gets the product name and its hazards.' },
-    { k: 'pick', from: 1 },
-    { k: 'order', t: 'The SDS sections that matter. Tap them in order.', items: ['Section 2: Hazards', 'Section 4: First aid', 'Section 6: Spills', 'Section 8: Protective gear'] },
-    { k: 'pick', from: 2 },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Skipping gloves for a quick oven clean.', r: false, why: 'Oven cleaner is corrosive. Gloves every time.' },
-      { t: 'Goggles on to change the dish machine chemicals.', r: true },
-      { t: 'Mixing bleach and ammonia for a stronger clean.', r: false, why: 'Together they make a toxic gas.' },
-      { t: 'Mixing at the dispenser instead of eyeballing it.', r: true },
-      { t: 'Getting trained on a new chemical before you use it.', r: true }
-    ] },
-    { k: 'pick', from: 3 },
-    { k: 'big', e: '📌', t: 'In Michigan, find the Right to Know poster.', s: 'It shows where the SDS live. A new or revised SDS gets a posted notice within 5 working days.' },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"reveal","q":"You have the right to know what?","a":"Every chemical you work with.","s":"What it is, how it can hurt you, and how to protect yourself. Ask to see any SDS, any time."},
+    {"k":"list","t":"Every label has six parts","items":["Product name","Signal word: Danger or Warning","Pictograms: the red diamonds","Hazard statements: what it does to you","Precautionary statements: how to stay safe","Supplier name and phone"]},
+    {"k":"pick","from":0},
+    {"k":"spot","t":"Tap every chemical breaking the rules","tiles":[{"e":"🧴","t":"Spray bottle with no label","bad":true},{"e":"🏷️","t":"Spray bottle labeled with name and hazards"},{"e":"🥤","t":"Degreaser poured into a water bottle","bad":true},{"e":"🪣","t":"Sanitizer bucket stored under the prep table"},{"e":"🧪","t":"Two cleaners mixed in one bucket","bad":true},{"e":"🍽️","t":"Oven cleaner on the shelf above clean plates","bad":true}]},
+    {"k":"pick","from":1},
+    {"k":"order","t":"The SDS sections that matter. Tap them in order.","items":["Section 2: Hazards","Section 4: First aid","Section 6: Spills","Section 8: Protective gear"]},
+    {"k":"pick","from":2},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Skipping gloves for a quick oven clean.","r":false,"why":"Oven cleaner is corrosive. Gloves every time."},{"t":"Goggles on to change the dish machine chemicals.","r":true},{"t":"Mixing bleach and ammonia for a stronger clean.","r":false,"why":"Together they make a toxic gas."},{"t":"Mixing at the dispenser instead of eyeballing it.","r":true},{"t":"Getting trained on a new chemical before you use it.","r":true}]},
+    {"k":"pick","from":3},
+    {"k":"big","e":"📌","t":"In Michigan, find the Right to Know poster.","s":"It shows where the SDS live. A new or revised SDS gets a posted notice within 5 working days."},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   burns: [
-    { k: 'big', e: '🔥', t: 'Heat is everywhere.', s: 'Fryers, flattops, ovens, and steam. Respect every one.' },
-    { k: 'reveal', q: 'Why never grab a hot pan with a wet towel?', a: 'Steam.', s: 'Water turns to steam in your hand. Dry towels or mitts only.' },
-    { k: 'big', e: '🍳', t: 'Handles in. Hot handles marked.', s: 'Turn handles away from the edge. Drape a dry towel on any pan fresh out of the oven.' },
-    { k: 'sayit', t: '“Hot pan, coming through!”', s: 'Loud enough to beat the hood fans. Every time you move with heat.' },
-    { k: 'pick', from: 3 },
-    { k: 'swipe', t: 'At the fryer: safe or not?', l: 'Not safe', r: 'Safe', items: [
-      { t: 'Shaking the ice off fries before they hit the oil', r: true },
-      { t: 'Dropping wet food in fast', r: false, why: 'Water and hot oil explode.' },
-      { t: 'Lowering the basket slowly', r: true },
-      { t: 'Filtering hot oil without being trained', r: false, why: 'Cooled oil and a trained hand only.' },
-      { t: 'Leaning over the fryer to grab a ticket', r: false }
-    ] },
-    { k: 'big', e: '🧯', t: 'Never water on a grease fire.', s: 'Water hits burning oil and throws it across the kitchen.' },
-    { k: 'order', t: 'Grease fire. Tap it in order.', items: ['Shut off the heat if it’s safe', 'Slide a lid or sheet pan over it', 'Too big? Pull the hood system or grab the Class K', 'Get everyone out and call 911'] },
-    { k: 'pick', from: 1 },
-    { k: 'order', t: 'Treat a burn. Tap it in order.', items: ['Cool running water, 10 minutes or more', 'Take off rings or a watch near it', 'Cover it loosely, never pop a blister', 'Tell a manager'] },
-    { k: 'pick', from: 2 },
-    { k: 'spot', t: 'Spot the burn risks', tiles: [
-      { e: '🧽', t: 'Grabbing a sheet pan with a wet towel', bad: true }, { e: '🧤', t: 'Dry oven mitts by the oven' },
-      { e: '🍳', t: 'Pan handle sticking out over the edge', bad: true }, { e: '🫕', t: 'Lid lifted away from the face' },
-      { e: '🧊', t: 'Frozen fries dumped in, ice and all', bad: true }, { e: '🧯', t: 'Class K extinguisher by the line' }
-    ] },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"reveal","q":"Why never grab a hot pan with a wet towel?","a":"Steam.","s":"Water turns to steam in your hand. Dry towels or mitts only."},
+    {"k":"sayit","t":"“Hot pan, coming through!”","s":"Loud enough to beat the hood fans. Every time you move with heat."},
+    {"k":"pick","from":3},
+    {"k":"swipe","t":"At the fryer: safe or not?","l":"Not safe","r":"Safe","items":[{"t":"Shaking the ice off fries before they hit the oil","r":true},{"t":"Dropping wet food in fast","r":false,"why":"Water and hot oil explode."},{"t":"Lowering the basket slowly","r":true},{"t":"Filtering hot oil without being trained","r":false,"why":"Cooled oil and a trained hand only."},{"t":"Leaning over the fryer to grab a ticket","r":false}]},
+    {"k":"big","e":"🧯","t":"Never water on a grease fire.","s":"Water hits burning oil and throws it across the kitchen."},
+    {"k":"order","t":"Grease fire. Tap it in order.","items":["Shut off the heat if it’s safe","Slide a lid or sheet pan over it","Too big? Pull the hood system or grab the Class K","Get everyone out and call 911"]},
+    {"k":"pick","from":1},
+    {"k":"order","t":"Treat a burn. Tap it in order.","items":["Cool running water, 10 minutes or more","Take off rings or a watch near it","Cover it loosely, never pop a blister","Tell a manager"]},
+    {"k":"pick","from":2},
+    {"k":"spot","t":"Spot the burn risks","tiles":[{"e":"🧽","t":"Grabbing a sheet pan with a wet towel","bad":true},{"e":"🧤","t":"Dry oven mitts by the oven"},{"e":"🍳","t":"Pan handle sticking out over the edge","bad":true},{"e":"🫕","t":"Lid lifted away from the face"},{"e":"🧊","t":"Frozen fries dumped in, ice and all","bad":true},{"e":"🧯","t":"Class K extinguisher by the line"}]},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   hands: [
-    { k: 'big', e: '🧼', t: 'Hands make more guests sick than anything else.', s: 'The fix takes 20 seconds. Let’s go.' },
-    { k: 'reveal', q: 'Guess. How long is a real handwash?', a: '20 seconds', s: 'Scrub for 10 to 15 of them. Hum the birthday song twice.' },
-    { k: 'timer', t: 'Try it right now', s: 'At the handwash sink, with your trainer watching. Start the clock when the water hits your hands.', secs: 20 },
-    { k: 'list', t: 'The wash', items: ['Handwash sink only', 'Warm water, at least 100°F, and soap', 'Scrub hands, wrists, nails, and between fingers', 'Paper towel dries and turns off the faucet'] },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Using hand sanitizer instead of a handwash.', r: false, why: 'It never replaces a wash.' },
-      { t: 'Putting gloves on clean, washed hands.', r: true },
-      { t: 'Skipping the wash because your hands look clean.', r: false, why: 'Germs don’t show.' },
-      { t: 'Washing after your phone, before you touch food.', r: true },
-      { t: 'Washing after cracking raw eggs, before you touch toast.', r: true }
-    ] },
-    { k: 'big', e: '🧤', t: 'No bare hands on ready to eat food.', s: 'Bread, fruit, garnish, desserts. Gloves, tongs, or deli tissue.' },
-    { k: 'pick', from: 1 },
-    { k: 'big', e: '🤒', t: 'Sick means home.', s: 'Coming in sick is not teamwork. It puts every guest and every teammate at risk.' },
-    { k: 'spot', t: 'Tap everything you report to a manager before a shift', tiles: [
-      { e: '🤮', t: 'Vomiting', bad: true }, { e: '🚽', t: 'Diarrhea', bad: true }, { e: '😴', t: 'Tired after a late night' },
-      { e: '🟡', t: 'Yellow skin or eyes', bad: true }, { e: '🤒', t: 'Sore throat with fever', bad: true }, { e: '🦶', t: 'Sore feet' },
-      { e: '🩹', t: 'An infected cut', bad: true }, { e: '💇', t: 'A bad haircut' }
-    ] },
-    { k: 'pick', from: 2 },
-    { k: 'big', e: '📞', t: 'Call your manager before your shift.', s: 'As early as you can. A text to a coworker is not a call out.' },
-    { k: 'vs' },
-    { k: 'list', t: 'Dress the part', items: ['Hair tied back or under a hat', 'A plain band only. No bracelets or watches', 'Short, clean nails', 'Your drink: covered, with a straw'] },
-    { k: 'duet' }
+    {"k":"reveal","q":"Guess. How long is a real handwash?","a":"20 seconds","s":"Scrub for 10 to 15 of them. Hum the birthday song twice."},
+    {"k":"timer","t":"Try it right now","s":"At the handwash sink, with your trainer watching. Start the clock when the water hits your hands.","secs":20},
+    {"k":"list","t":"The wash","items":["Handwash sink only","Warm water, at least 100°F, and soap","Scrub hands, wrists, nails, and between fingers","Paper towel dries and turns off the faucet"]},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Using hand sanitizer instead of a handwash.","r":false,"why":"It never replaces a wash."},{"t":"Putting gloves on clean, washed hands.","r":true},{"t":"Skipping the wash because your hands look clean.","r":false,"why":"Germs don’t show."},{"t":"Washing after your phone, before you touch food.","r":true},{"t":"Washing after cracking raw eggs, before you touch toast.","r":true}]},
+    {"k":"big","e":"🧤","t":"No bare hands on ready to eat food.","s":"Bread, fruit, garnish, desserts. Gloves, tongs, or deli tissue."},
+    {"k":"pick","from":1},
+    {"k":"big","e":"🤒","t":"Sick means home.","s":"Call your manager before your shift. A text to a coworker is not a call out."},
+    {"k":"spot","t":"Tap everything you report to a manager before a shift","tiles":[{"e":"🤮","t":"Vomiting","bad":true},{"e":"🚽","t":"Diarrhea","bad":true},{"e":"😴","t":"Tired after a late night"},{"e":"🟡","t":"Yellow skin or eyes","bad":true},{"e":"🤒","t":"Sore throat with fever","bad":true},{"e":"🦶","t":"Sore feet"},{"e":"🩹","t":"An infected cut","bad":true},{"e":"💇","t":"A bad haircut"}]},
+    {"k":"pick","from":2},
+    {"k":"vs"},
+    {"k":"list","t":"Dress the part","items":["Hair tied back or under a hat","A plain band only. No bracelets or watches","Short, clean nails","Your drink: covered, with a straw"]},
+    {"k":"duet"}
   ],
   temps: [
-    { k: 'big', e: '🌡️', t: '41°F to 135°F.', s: 'The Danger Zone. Germs grow fastest right here.' },
-    { k: 'slider', q: 'Cold food holds at or below…', min: 30, max: 60, step: 1, a: 41, unit: '°F', why: '41°F or below. Every cooler, every cold rail.' },
-    { k: 'slider', q: 'Hot food holds at or above…', min: 100, max: 180, step: 5, a: 135, unit: '°F', why: '135°F or above in the hot well.' },
-    { k: 'big', e: '🔎', t: 'Probe it. Never guess.', s: 'Thickest part. Color and feel are not a temperature.' },
-    { k: 'slider', q: 'Chicken is done at…', min: 120, max: 200, step: 5, a: 165, unit: '°F', why: 'Poultry cooks to 165°F.' },
-    { k: 'pick', q: 'Burgers and sausage cook to…', o: ['135°F', '145°F', '155°F', '175°F'], a: 2, why: 'Anything ground cooks to 155°F.' },
-    { k: 'list', t: 'Cook temps', items: ['Chicken: 165°F', 'Burgers, sausage, anything ground: 155°F', 'Eggs held hot in a batch: 155°F', 'Eggs to order, shrimp, fish: 145°F', 'Reheat to hold hot: 165°F within 2 hours'] },
-    { k: 'reveal', q: 'Your thermometer sits in ice water. What should it read?', a: '32°F', s: 'Off? It goes to the manager, not back in the drawer.' },
-    { k: 'order', t: 'Cooling. Tap it in order.', items: ['Starts at 135°F', 'Down to 70°F within 2 hours', 'Down to 41°F within 4 more hours', 'Six hours total, or it’s thrown out'] },
-    { k: 'pick', from: 2 },
-    { k: 'swipe', t: 'Safe way to thaw?', l: 'Not safe', r: 'Safe', items: [
-      { t: 'In the cooler', r: true }, { t: 'On the counter overnight', r: false },
-      { t: 'Under cold running water', r: true }, { t: 'As part of cooking', r: true }, { t: 'In a sink of warm water', r: false }
-    ] },
-    { k: 'big', e: '🏷️', t: 'No label, no use.', s: 'Item, date made, use by date. Ready to eat food keeps 7 days, and the day it’s made is day 1.' },
-    { k: 'pick', from: 3 },
-    { k: 'big', e: '🥛', t: 'Milk for coffee stays cold.', s: 'Never top off an old pitcher with new milk.' },
-    { k: 'duet' }
+    {"k":"slider","q":"Cold food holds at or below…","min":30,"max":60,"step":1,"a":41,"unit":"°F","why":"41°F or below. Every cooler, every cold rail."},
+    {"k":"slider","q":"Hot food holds at or above…","min":100,"max":180,"step":5,"a":135,"unit":"°F","why":"135°F or above in the hot well."},
+    {"k":"big","e":"🔎","t":"Probe it. Never guess.","s":"Thickest part. Color and feel are not a temperature."},
+    {"k":"slider","q":"Chicken is done at…","min":120,"max":200,"step":5,"a":165,"unit":"°F","why":"Poultry cooks to 165°F."},
+    {"k":"pick","q":"Burgers and sausage cook to…","o":["135°F","145°F","155°F","175°F"],"a":2,"why":"Anything ground cooks to 155°F."},
+    {"k":"list","t":"Cook temps","items":["Chicken: 165°F","Burgers, sausage, anything ground: 155°F","Eggs held hot in a batch: 155°F","Eggs to order, shrimp, fish: 145°F","Reheat to hold hot: 165°F within 2 hours"]},
+    {"k":"reveal","q":"Your thermometer sits in ice water. What should it read?","a":"32°F","s":"Off? It goes to the manager, not back in the drawer."},
+    {"k":"order","t":"Cooling. Tap it in order.","items":["Starts at 135°F","Down to 70°F within 2 hours","Down to 41°F within 4 more hours","Six hours total, or it’s thrown out"]},
+    {"k":"pick","from":2},
+    {"k":"swipe","t":"Safe way to thaw?","l":"Not safe","r":"Safe","items":[{"t":"In the cooler","r":true},{"t":"On the counter overnight","r":false},{"t":"Under cold running water","r":true},{"t":"As part of cooking","r":true},{"t":"In a sink of warm water","r":false}]},
+    {"k":"big","e":"🏷️","t":"No label, no use.","s":"Item, date made, use by date. Ready to eat food keeps 7 days, and the day it’s made is day 1."},
+    {"k":"pick","from":3},
+    {"k":"duet"}
   ],
   raw: [
-    { k: 'big', e: '🥩', t: 'Raw rides on hands, boards, knives, and towels.', s: 'Your job is to break the ride.' },
-    { k: 'big', e: '🧊', t: 'Higher cook temp, lower shelf.', s: 'One rule sets the whole walk in.' },
-    { k: 'order', t: 'Build the walk in. Top shelf first.', items: ['Ready to eat food', 'Seafood and shell eggs', 'Whole cuts of pork and beef', 'Ground meat and sausage', 'Raw chicken'] },
-    { k: 'spot', t: 'Spot what’s wrong in this walk in', tiles: [
-      { e: '🐔', t: 'Raw chicken above the cut fruit', bad: true }, { e: '🍓', t: 'Cut fruit, covered and labeled, top shelf' },
-      { e: '📦', t: 'A case sitting on the floor', bad: true }, { e: '🥓', t: 'Bacon below the shell eggs' },
-      { e: '🥣', t: 'A sauce with no label', bad: true }, { e: '🧀', t: 'Cheese, covered, on the top shelf' }
-    ] },
-    { k: 'pick', from: 2 },
-    { k: 'list', t: 'On the line', items: ['Raw and ready never share a board, knife, or towel', 'Touched raw egg? Swap the utensil', 'Shells go in the trash. Then wash and change gloves'] },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Flipping the board over to use the other side.', r: false, why: 'Wash, rinse, sanitize.' },
-      { t: 'Washing produce even when you peel it.', r: true },
-      { t: 'Keeping wiping cloths in sanitizer between wipes.', r: true },
-      { t: 'Wiping your hands on your apron before you plate.', r: false, why: 'Wash them instead.' }
-    ] },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"big","e":"🧊","t":"Higher cook temp, lower shelf.","s":"One rule sets the whole walk in."},
+    {"k":"order","t":"Build the walk in. Top shelf first.","items":["Ready to eat food","Seafood and shell eggs","Whole cuts of pork and beef","Ground meat and sausage","Raw chicken"]},
+    {"k":"spot","t":"Spot what’s wrong in this walk in","tiles":[{"e":"🐔","t":"Raw chicken above the cut fruit","bad":true},{"e":"🍓","t":"Cut fruit, covered and labeled, top shelf"},{"e":"📦","t":"A case sitting on the floor","bad":true},{"e":"🥓","t":"Bacon below the shell eggs"},{"e":"🥣","t":"A sauce with no label","bad":true},{"e":"🧀","t":"Cheese, covered, on the top shelf"}]},
+    {"k":"pick","from":2},
+    {"k":"list","t":"On the line","items":["Raw and ready never share a board, knife, or towel","Touched raw egg? Swap the utensil","Shells go in the trash. Then wash and change gloves"]},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Flipping the board over to use the other side.","r":false,"why":"Wash, rinse, sanitize."},{"t":"Washing produce even when you peel it.","r":true},{"t":"Keeping wiping cloths in sanitizer between wipes.","r":true},{"t":"Wiping your hands on your apron before you plate.","r":false,"why":"Wash them instead."}]},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   allergy: [
-    { k: 'big', e: '🥜', t: 'One bite can send a guest to the hospital.', s: 'When a guest names an allergy, it travels with the order. Every time.' },
-    { k: 'reveal', q: 'How many major food allergens are there?', a: '9', s: 'Milk, eggs, wheat, soy, fish, shellfish, tree nuts, peanuts, and sesame.' },
-    { k: 'spot', t: 'Tap all of the Big 9', tiles: [
-      { e: '🥛', t: 'Milk', bad: true }, { e: '🍓', t: 'Strawberries' }, { e: '🥚', t: 'Eggs', bad: true },
-      { e: '🌾', t: 'Wheat', bad: true }, { e: '🫘', t: 'Soy', bad: true }, { e: '🌽', t: 'Corn' },
-      { e: '🐟', t: 'Fish', bad: true }, { e: '🦐', t: 'Shellfish', bad: true }, { e: '🧄', t: 'Garlic' },
-      { e: '🌰', t: 'Tree nuts', bad: true }, { e: '🥜', t: 'Peanuts', bad: true }, { e: '🍔', t: 'Sesame', bad: true }
-    ] },
-    { k: 'swipe', t: 'Where allergens hide', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Hummus for a guest with a sesame allergy.', r: false, why: 'Tahini is made from sesame.' },
-      { t: 'An almond milk latte for a guest with a tree nut allergy.', r: false, why: 'Almonds are a tree nut.' },
-      { t: 'Classic Caesar for a guest with a fish allergy.', r: false, why: 'Anchovies. Worcestershire sauce too.' },
-      { t: 'Checking the soy sauce label for a wheat allergy.', r: true, why: 'Most soy sauce is made with wheat.' },
-      { t: 'Treating shrimp and fish as two separate allergens.', r: true, why: 'Shrimp is shellfish. Fish and shellfish are separate allergens.' }
-    ] },
-    { k: 'pick', from: 1 },
-    { k: 'big', e: '🍞', t: 'Never promise zero contact.', s: 'Shared kitchens share crumbs. Tell guests what the kitchen does, and let a manager answer what you are not sure of.' },
-    { k: 'order', t: 'The allergy path. Tap it in order.', items: ['Listen and thank them', 'Repeat the allergy back', 'Note it in the POS', 'Tell the kitchen out loud', 'Name the allergy as you set the plate down'] },
-    { k: 'sayit', t: '“Thank you for telling me. I’ll make sure that goes with your order.”', s: 'Say it out loud, then repeat the allergy back.' },
-    { k: 'pick', from: 3 },
-    { k: 'list', t: 'Back of house: stop cross contact', items: ['Fresh hands, fresh gloves', 'Clean, sanitized pan, board, and utensils', 'Shared griddles and fryer oil carry allergens. Use a separate pan', 'Expo gives allergy plates extra eyes'] },
-    { k: 'pick', q: 'A guest’s lips start to swell after a few bites. You…', o: ['Get them water and wait', 'Get a manager and call 911', 'Send them to the restroom', 'Offer a different dish'], a: 1, why: 'Swelling or trouble breathing means 911. Stay with the guest.' },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"reveal","q":"How many major food allergens are there?","a":"9","s":"Milk, eggs, wheat, soy, fish, shellfish, tree nuts, peanuts, and sesame."},
+    {"k":"spot","t":"Tap all of the Big 9","tiles":[{"e":"🥛","t":"Milk","bad":true},{"e":"🍓","t":"Strawberries"},{"e":"🥚","t":"Eggs","bad":true},{"e":"🌾","t":"Wheat","bad":true},{"e":"🫘","t":"Soy","bad":true},{"e":"🌽","t":"Corn"},{"e":"🐟","t":"Fish","bad":true},{"e":"🦐","t":"Shellfish","bad":true},{"e":"🧄","t":"Garlic"},{"e":"🌰","t":"Tree nuts","bad":true},{"e":"🥜","t":"Peanuts","bad":true},{"e":"🍔","t":"Sesame","bad":true}]},
+    {"k":"swipe","t":"Where allergens hide","l":"Unsafe","r":"Safe","items":[{"t":"Hummus for a guest with a sesame allergy.","r":false,"why":"Tahini is made from sesame."},{"t":"An almond milk latte for a guest with a tree nut allergy.","r":false,"why":"Almonds are a tree nut."},{"t":"Classic Caesar for a guest with a fish allergy.","r":false,"why":"Anchovies. Worcestershire sauce too."},{"t":"Checking the soy sauce label for a wheat allergy.","r":true,"why":"Most soy sauce is made with wheat."},{"t":"Treating shrimp and fish as two separate allergens.","r":true,"why":"Shrimp is shellfish. Fish and shellfish are separate allergens."}]},
+    {"k":"pick","from":1},
+    {"k":"big","e":"🍞","t":"Never promise zero contact.","s":"Shared kitchens share crumbs. Tell guests what the kitchen does, and let a manager answer what you are not sure of."},
+    {"k":"order","t":"The allergy path. Tap it in order.","items":["Listen and thank them","Repeat the allergy back","Note it in the POS","Tell the kitchen out loud","Name the allergy as you set the plate down"]},
+    {"k":"sayit","t":"“Thank you for telling me. I’ll make sure that goes with your order.”","s":"Say it out loud, then repeat the allergy back."},
+    {"k":"pick","from":3},
+    {"k":"list","t":"Back of house: stop cross contact","items":["Fresh hands, fresh gloves","Clean, sanitized pan, board, and utensils","Shared griddles and fryer oil carry allergens. Use a separate pan","Expo gives allergy plates extra eyes"]},
+    {"k":"pick","q":"A guest’s lips start to swell after a few bites. You…","o":["Get them water and wait","Get a manager and call 911","Send them to the restroom","Offer a different dish"],"a":1,"why":"Swelling or trouble breathing means 911. Stay with the guest."},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   clean: [
-    { k: 'big', e: '🫧', t: 'Clean what you can see. Sanitize what you can’t.', s: 'Both, in that order.' },
-    { k: 'order', t: 'The 3 compartment sink. Tap it in order.', items: ['Scrape', 'Wash', 'Rinse', 'Sanitize', 'Air dry'] },
-    { k: 'reveal', q: 'Towel dry or air dry?', a: 'Air dry. Always.', s: 'A towel puts germs right back on.' },
-    { k: 'big', e: '🧪', t: 'Test the bucket.', s: 'Use a strip. Dirty, cloudy, or low? Mix a fresh one.' },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Storing sanitizer buckets below and away from food.', r: true },
-      { t: 'Mixing bleach and ammonia to clean better.', r: false, why: 'Together they make a toxic gas. Never mix chemicals.' },
-      { t: 'Storing a chemical in a food container.', r: false, why: 'Someone will think it is food.' },
-      { t: 'Checking the SDS when a chemical splashes.', r: true },
-      { t: 'Running kitchen knives through the dish machine.', r: false, why: 'Hand wash only.' }
-    ] },
-    { k: 'big', e: '🧊', t: 'Ice is food.', s: 'Scoop with the scoop, handle up. Never a glass, a cup, or your hands.' },
-    { k: 'pick', from: 2 },
-    { k: 'spot', t: 'Spot the problems', tiles: [
-      { e: '🥤', t: 'A glass used to scoop ice', bad: true }, { e: '🪣', t: 'Bucket tested and in range' },
-      { e: '🧽', t: 'The same gray rag since the first rush', bad: true }, { e: '🍽️', t: 'Dishes air drying' },
-      { e: '🧴', t: 'A spray bottle with no label', bad: true }, { e: '🚪', t: 'Back door propped open', bad: true }
-    ] },
-    { k: 'big', e: '🐭', t: 'See a pest? Tell a manager.', s: 'Never spray anything yourself.' },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"order","t":"The 3 compartment sink. Tap it in order.","items":["Scrape","Wash","Rinse","Sanitize","Air dry"]},
+    {"k":"reveal","q":"Towel dry or air dry?","a":"Air dry. Always.","s":"A towel puts germs right back on."},
+    {"k":"big","e":"🧪","t":"Test the bucket.","s":"Use a strip. Dirty, cloudy, or low? Mix a fresh one."},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Storing sanitizer buckets below and away from food.","r":true},{"t":"Mixing bleach and ammonia to clean better.","r":false,"why":"Together they make a toxic gas. Never mix chemicals."},{"t":"Storing a chemical in a food container.","r":false,"why":"Someone will think it is food."},{"t":"Checking the SDS when a chemical splashes.","r":true},{"t":"Running kitchen knives through the dish machine.","r":false,"why":"Hand wash only."}]},
+    {"k":"big","e":"🧊","t":"Ice is food.","s":"Scoop with the scoop, handle up. Never a glass, a cup, or your hands."},
+    {"k":"pick","from":2},
+    {"k":"spot","t":"Spot the problems","tiles":[{"e":"🥤","t":"A glass used to scoop ice","bad":true},{"e":"🪣","t":"Bucket tested and in range"},{"e":"🧽","t":"The same gray rag since the first rush","bad":true},{"e":"🍽️","t":"Dishes air drying"},{"e":"🧴","t":"A spray bottle with no label","bad":true},{"e":"🚪","t":"Back door propped open","bad":true}]},
+    {"k":"big","e":"🐭","t":"See a pest? Tell a manager.","s":"Never spray anything yourself."},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   hot: [
-    { k: 'big', e: '☕', t: 'Every pour is hot.', s: 'Fresh coffee can burn skin in seconds. Every hot drink gets handled with caution.' },
-    { k: 'big', e: '🧒', t: 'Kids at the table change everything.', s: 'Never set hot drinks or hot plates in front of or within reach of children.' },
-    { k: 'sayit', t: '“I’m setting this away from little hands.”', s: 'Carafe next to the parents, with their empty mugs. Then: “Pour whenever you’re ready.”' },
-    { k: 'pick', from: 0 },
-    { k: 'spot', t: 'Tap every unsafe move', tiles: [
-      { e: '☕', t: 'Mug set at the edge, next to a toddler', bad: true }, { e: '🥤', t: 'Mugs filled at the station and carried out', bad: true },
-      { e: '🫗', t: 'Pouring over the table while a kid reaches', bad: true }, { e: '🫖', t: 'Tea pot set with the handle toward the guest' },
-      { e: '🙋', t: 'A guest holds their mug out and you pour', bad: true }, { e: '👪', t: 'Carafe set by the parents, away from little hands' }
-    ] },
-    { k: 'list', t: 'The pour', items: ['At the table, every time. Never filled at the station', 'Carafe by the handle, close to your body', 'Pour away from the guest, clear of laps and phones', 'Out of reach? Ask the guest to slide the mug over', 'Fill to a finger below the rim'] },
-    { k: 'sayit', t: '“Hot behind!”', s: 'And “Hot coming through.” Say it like you mean it.' },
-    { k: 'order', t: 'To go hot drink. Tap it in order.', items: ['Fill to a finger below the rim', 'Press the lid down all the way around', 'Sleeve it', 'Two or more go in a carrier', 'Hand it off by the cup, not the lid'] },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Filling mugs at the station and carrying them out.', r: false, why: 'Coffee is poured at the table, away from the guest.' },
-      { t: 'Pulling the brew basket while it’s still dripping.', r: false, why: 'Wait until it stops.' },
-      { t: 'Putting ice on a burn.', r: false, why: 'Cool running water. No ice, no butter.' },
-      { t: 'Reporting every burn, guest or teammate.', r: true },
-      { t: 'Handing a child’s hot chocolate to the adult first.', r: true }
-    ] },
-    { k: 'pick', from: 3 },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"big","e":"🧒","t":"Kids at the table change everything.","s":"Never set hot drinks or hot plates in front of or within reach of children."},
+    {"k":"sayit","t":"“I’m setting this away from little hands.”","s":"Carafe next to the parents, with their empty mugs. Then: “Pour whenever you’re ready.”"},
+    {"k":"pick","from":0},
+    {"k":"spot","t":"Tap every unsafe move","tiles":[{"e":"☕","t":"Mug set at the edge, next to a toddler","bad":true},{"e":"🥤","t":"Mugs filled at the station and carried out","bad":true},{"e":"🫗","t":"Pouring over the table while a kid reaches","bad":true},{"e":"🫖","t":"Tea pot set with the handle toward the guest"},{"e":"🙋","t":"A guest holds their mug out and you pour","bad":true},{"e":"👪","t":"Carafe set by the parents, away from little hands"}]},
+    {"k":"list","t":"The pour","items":["At the table, every time. Never filled at the station","Carafe by the handle, close to your body","Pour away from the guest, clear of laps and phones","Out of reach? Ask the guest to slide the mug over","Fill to a finger below the rim"]},
+    {"k":"sayit","t":"“Hot behind!”","s":"And “Hot coming through.” Say it like you mean it."},
+    {"k":"order","t":"To go hot drink. Tap it in order.","items":["Fill to a finger below the rim","Press the lid down all the way around","Sleeve it","Two or more go in a carrier","Hand it off by the cup, not the lid"]},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Filling mugs at the station and carrying them out.","r":false,"why":"Coffee is poured at the table, away from the guest."},{"t":"Pulling the brew basket while it’s still dripping.","r":false,"why":"Wait until it stops."},{"t":"Putting ice on a burn.","r":false,"why":"Cool running water. No ice, no butter."},{"t":"Reporting every burn, guest or teammate.","r":true},{"t":"Handing a child’s hot chocolate to the adult first.","r":true}]},
+    {"k":"pick","from":3},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   knife: [
-    { k: 'big', e: '🔪', t: 'Most cuts happen in a hurry.', s: 'Slow, steady hands are faster than a trip to urgent care.' },
-    { k: 'reveal', q: 'Which is more dangerous, a sharp knife or a dull one?', a: 'Dull.', s: 'Dull knives slip. Tell a manager when a knife won’t cut clean.' },
-    { k: 'big', e: '🧤', t: 'Cutting glove on.', s: 'For prep and long cutting sessions. A single use glove goes over it for ready to eat food.' },
-    { k: 'swipe', t: 'Cutting glove: on or not needed?', l: 'Not needed', r: 'Glove on', items: [
-      { t: 'Dicing a case of onions', r: true },
-      { t: 'Cleaning the slicer blade', r: true },
-      { t: 'Cutting one lemon wheel for a drink', r: false, why: 'Quick garnish: board and claw grip. Long sessions get the glove.' },
-      { t: 'Breaking down a case of peppers', r: true }
-    ] },
-    { k: 'big', e: '✋', t: 'Claw grip.', s: 'Fingertips tucked, knuckles guide the blade. Board on a damp towel so it can’t slide.' },
-    { k: 'pick', from: 0 },
-    { k: 'sayit', t: '“Sharp behind!”', s: 'Point down, edge back, at your side. Every time you move.' },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Handing a knife to a teammate, handle first.', r: false, why: 'Set it down and let them pick it up.' },
-      { t: 'Hand washing kitchen knives.', r: true },
-      { t: 'Dropping a dirty knife in soapy water to soak.', r: false, why: 'Someone reaches in blind.' },
-      { t: 'Opening a box with your knife.', r: false, why: 'Box cutter, blade retracted after.' },
-      { t: 'Cutting citrus and garnish on a board.', r: true }
-    ] },
-    { k: 'order', t: 'You got cut. Tap it in order.', items: ['Pressure with a clean towel', 'Tell a manager', 'Bandage, then a glove', 'Toss food with blood on it and sanitize the surface'] },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"reveal","q":"Which is more dangerous, a sharp knife or a dull one?","a":"Dull.","s":"Dull knives slip. Tell a manager when a knife won’t cut clean."},
+    {"k":"swipe","t":"Cutting glove: on or not needed?","l":"Not needed","r":"Glove on","items":[{"t":"Dicing a case of onions","r":true},{"t":"Cleaning the slicer blade","r":true},{"t":"Cutting one lemon wheel for a drink","r":false,"why":"Quick garnish: board and claw grip. Long sessions get the glove."},{"t":"Breaking down a case of peppers","r":true}]},
+    {"k":"big","e":"✋","t":"Claw grip.","s":"Fingertips tucked, knuckles guide the blade. Board on a damp towel so it can’t slide."},
+    {"k":"pick","from":0},
+    {"k":"sayit","t":"“Sharp behind!”","s":"Point down, edge back, at your side. Every time you move."},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Handing a knife to a teammate, handle first.","r":false,"why":"Set it down and let them pick it up."},{"t":"Hand washing kitchen knives.","r":true},{"t":"Dropping a dirty knife in soapy water to soak.","r":false,"why":"Someone reaches in blind."},{"t":"Opening a box with your knife.","r":false,"why":"Box cutter, blade retracted after."},{"t":"Cutting citrus and garnish on a board.","r":true}]},
+    {"k":"order","t":"You got cut. Tap it in order.","items":["Pressure with a clean towel","Tell a manager","Bandage, then a glove","Toss food with blood on it and sanitize the surface"]},
+    {"k":"vs"},
+    {"k":"duet"}
   ],
   floors: [
-    { k: 'big', e: '🥾', t: 'No slip resistant shoes, no shift.', s: 'Required every shift, front and back of house. Slips and falls are among the most common restaurant injuries.' },
-    { k: 'reveal', q: 'What actually grips a wet, greasy floor?', a: 'Soft rubber and deep tread.', s: 'Look for the slip resistant label too. The tread channels water and grease away so the sole can grip.' },
-    { k: 'swipe', t: 'Shoe check: usable or not?', l: 'Not usable', r: 'Usable', items: [
-      { t: 'Slip resistant label, deep tread, laces tied', r: true },
-      { t: 'Slip resistant, but worn flat at the ball of the foot', r: false, why: 'Worn flat means no grip. Replace them.' },
-      { t: 'Mesh running shoes with a regular sole', r: false, why: 'Mesh soaks up hot spills, and the sole isn’t built for grease.' },
-      { t: 'Clogs with holes and an open back', r: false, why: 'Open heels slide off, and holes let hot liquid in.' },
-      { t: 'Grease packed into the tread', r: false, why: 'Clean it out first. A clogged sole is a smooth sole.' },
-      { t: 'Closed toe, closed heel, sole not peeling', r: true }
-    ] },
-    { k: 'big', e: '👟', t: 'Flip them over every week.', s: 'Worn smooth at the ball or heel? Replace them before your next shift, not after a fall.' },
-    { k: 'pick', from: 3 },
-    { k: 'big', e: '💧', t: 'See a spill, own the spill.', s: 'Whoever sees it owns it. Even if it isn’t yours.' },
-    { k: 'order', t: 'Spill! Tap it in order.', items: ['Block it', 'Wet floor sign out', 'Clean it', 'Dry it', 'Pull the sign once it’s dry'] },
-    { k: 'spot', t: 'Spot the hazards', tiles: [
-      { e: '📦', t: 'A box in the walkway', bad: true }, { e: '👟', t: 'Slip resistant shoes, deep tread' },
-      { e: '🪑', t: 'A high chair in the aisle', bad: true }, { e: '🪜', t: 'Step stool for the top shelf' },
-      { e: '🩴', t: 'Flip flops behind the line', bad: true }, { e: '⚠️', t: 'Wet floor sign by a fresh mop job' },
-      { e: '🟫', t: 'A mat with a curled edge', bad: true }, { e: '🪣', t: 'Standing on a bucket', bad: true }
-    ] },
-    { k: 'sayit', t: '“Behind!” “Corner!”', s: 'Call outs keep the whole team on their feet.' },
-    { k: 'big', e: '🌧️', t: 'Weather walks in the door.', s: 'Rain and snow come in on every shoe. Entry mats down. Mop and sign the entry when it’s wet. Shovel and salt outside.' },
-    { k: 'pick', from: 1 },
-    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
-      { t: 'Picking up broken glass by hand, carefully.', r: false, why: 'Broom and dustpan. Damp paper towel for tiny pieces.' },
-      { t: 'Throwing out food or ice that broken glass got near.', r: true },
-      { t: 'Lifting with your legs, the load close to you.', r: true },
-      { t: 'Running because you’re in the weeds.', r: false, why: 'Walk. Fast is fine, running is not.' },
-      { t: 'Reporting every injury, no matter how small.', r: true }
-    ] },
-    { k: 'pick', from: 0 },
-    { k: 'vs' },
-    { k: 'duet' }
+    {"k":"reveal","q":"What actually grips a wet, greasy floor?","a":"Soft rubber and deep tread.","s":"Look for the slip resistant label too. The tread channels water and grease away so the sole can grip."},
+    {"k":"swipe","t":"Shoe check: usable or not?","l":"Not usable","r":"Usable","items":[{"t":"Slip resistant label, deep tread, laces tied","r":true},{"t":"Slip resistant, but worn flat at the ball of the foot","r":false,"why":"Worn flat means no grip. Replace them."},{"t":"Mesh running shoes with a regular sole","r":false,"why":"Mesh soaks up hot spills, and the sole isn’t built for grease."},{"t":"Clogs with holes and an open back","r":false,"why":"Open heels slide off, and holes let hot liquid in."},{"t":"Grease packed into the tread","r":false,"why":"Clean it out first. A clogged sole is a smooth sole."},{"t":"Closed toe, closed heel, sole not peeling","r":true}]},
+    {"k":"pick","from":3},
+    {"k":"big","e":"💧","t":"See a spill, own the spill.","s":"Whoever sees it owns it. Even if it isn’t yours."},
+    {"k":"order","t":"Spill! Tap it in order.","items":["Block it","Wet floor sign out","Clean it","Dry it","Pull the sign once it’s dry"]},
+    {"k":"spot","t":"Spot the hazards","tiles":[{"e":"📦","t":"A box in the walkway","bad":true},{"e":"👟","t":"Slip resistant shoes, deep tread"},{"e":"🪑","t":"A high chair in the aisle","bad":true},{"e":"🪜","t":"Step stool for the top shelf"},{"e":"🩴","t":"Flip flops behind the line","bad":true},{"e":"⚠️","t":"Wet floor sign by a fresh mop job"},{"e":"🟫","t":"A mat with a curled edge","bad":true},{"e":"🪣","t":"Standing on a bucket","bad":true}]},
+    {"k":"sayit","t":"“Behind!” “Corner!”","s":"Call outs keep the whole team on their feet."},
+    {"k":"pick","from":1},
+    {"k":"swipe","t":"Unsafe or safe?","l":"Unsafe","r":"Safe","items":[{"t":"Picking up broken glass by hand, carefully.","r":false,"why":"Broom and dustpan. Damp paper towel for tiny pieces."},{"t":"Throwing out food or ice that broken glass got near.","r":true},{"t":"Lifting with your legs, the load close to you.","r":true},{"t":"Running because you’re in the weeds.","r":false,"why":"Walk. Fast is fine, running is not."},{"t":"Reporting every injury, no matter how small.","r":true}]},
+    {"k":"pick","from":0},
+    {"k":"vs"},
+    {"k":"duet"}
   ]
 };
 
@@ -1926,7 +1729,26 @@ window.REELS = {
       '<div class="leafline"><span>⚡ ' + leaves() + ' XP</span>' + (S.bestStreak ? '<span>🔥 Best streak ' + S.bestStreak + '</span>' : '') + '</div>' +
       '<div class="btn-row"><button class="btn primary" type="button" id="nextBtn">' + esc(n.b) + '</button></div>';
     $('#nextBtn').addEventListener('click', n.go);
+    var started = ln > 0 || fd > 0 || S.test.best != null || !!S.sign;
+    var dest = started ? $('#homeTop') : $('#homeDo');
+    if (card.parentNode !== dest) dest.appendChild(card);
+    $('#homeDo').classList.toggle('solo', started);
+    renderWhatMap();
   }
+  var GROUPS = [['people', 'Keep people safe'], ['food', 'Keep food safe']];
+  function renderWhatMap() {
+    $('#whatMap').innerHTML = GROUPS.map(function (g) {
+      var ls = []; D.lessons.forEach(function (l, i) { if (l.grp === g[0]) ls.push([l, i]); });
+      return '<div class="glass what-grp"><div class="what-h"><b>' + esc(g[1]) + '</b><span>Lessons ' + (ls[0][1] + 1) + ' to ' + (ls[ls.length - 1][1] + 1) + '</span></div>' +
+        '<div class="what-chips">' + ls.map(function (x) {
+          var l = x[0], done = lessonDone(l.id);
+          return '<button class="what-chip' + (done ? ' done' : '') + '" type="button" data-notes-id="' + l.id + '" aria-label="Lesson ' + (x[1] + 1) + ', ' + esc(l.short) + (done ? ', done' : '') + '">' +
+            '<i aria-hidden="true">' + l.icon + '</i><span>' + esc(l.short) + '</span>' + (done ? '<em aria-hidden="true">✓</em>' : '') + '</button>';
+        }).join('') + '</div></div>';
+    }).join('');
+  }
+  function openNotes(id) { goPage('page-learn'); setTimeout(function () { openLesson(id); }, 30); }
+  $('#whatMap').addEventListener('click', function (e) { var b = e.target.closest('[data-notes-id]'); if (b) openNotes(b.dataset.notesId); });
 
   function renderRole() {
     var seg = $('#roleSeg');
@@ -1964,8 +1786,7 @@ window.REELS = {
       var i = $(x[0]); i.addEventListener('input', function () { prof()[x[1]] = i.value.slice(0, 60); save(); paintProfile(); renderHome(); });
     });
     paintProfile();
-    $('#stepsList').innerHTML = D.steps.map(function (s) { return '<li><strong>' + esc(s[0]) + '.</strong> ' + esc(s[1]) + '</li>'; }).join('');
-    $('#noGives').innerHTML = D.noGives.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+    $('#stepsList').innerHTML = D.steps.map(function (s, i) { return '<div class="glass step"><span class="step-n">' + (i + 1) + '</span><b>' + esc(s[0]) + '</b><p>' + esc(s[1]) + '</p></div>'; }).join('');
     var r = $('#resetBtn'), armed = false, timer = 0;
     r.addEventListener('click', function () {
       if (!armed) { armed = true; r.textContent = 'Tap again to clear'; timer = setTimeout(function () { armed = false; r.textContent = 'Start over'; }, 4000); return; }
@@ -1976,14 +1797,19 @@ window.REELS = {
 
   /* ===== LEARN ===== */
   function renderLessonList() {
-    $('#lessonList').innerHTML = D.lessons.map(function (l, i) {
-      var done = lessonDone(l.id), lv = done ? (S.lessons[l.id].leaves || 0) : 0, n = (window.REELS[l.id] || []).length;
-      return '<div class="glass lesson-row' + (done ? ' is-done' : '') + '">' +
-        '<button class="l-main" type="button" data-open="' + l.id + '" aria-label="Play Lesson ' + (i + 1) + ', ' + esc(l.title) + '">' +
-        '<span class="l-icon" aria-hidden="true">' + l.icon + '<b class="l-play">▶</b></span>' +
-        '<span class="l-text"><span class="eyebrow">Lesson ' + (i + 1) + '</span><span class="l-title">' + esc(l.title) + '</span><span class="l-tag">' + n + ' cards, about ' + l.mins + ' min</span></span>' +
-        '<span class="chip' + (done ? ' done' : '') + '">' + (done ? '⚡ ' + lv : 'Play') + '</span></button>' +
-        '<button class="l-notes" type="button" data-notes="' + l.id + '">Notes</button></div>';
+    $('#lessonList').innerHTML = GROUPS.map(function (g) {
+      var rows = '';
+      D.lessons.forEach(function (l, i) {
+        if (l.grp !== g[0]) return;
+        var done = lessonDone(l.id), lv = done ? (S.lessons[l.id].leaves || 0) : 0, n = (window.REELS[l.id] || []).length + 2;
+        rows += '<div class="glass lesson-row' + (done ? ' is-done' : '') + '">' +
+          '<button class="l-main" type="button" data-open="' + l.id + '" aria-label="Play Lesson ' + (i + 1) + ', ' + esc(l.title) + '">' +
+          '<span class="l-icon" aria-hidden="true">' + l.icon + '<b class="l-play">▶</b></span>' +
+          '<span class="l-text"><span class="eyebrow">Lesson ' + (i + 1) + '</span><span class="l-title">' + esc(l.title) + '</span><span class="l-tag">' + esc(l.short) + ' · ' + l.mins + ' min</span></span>' +
+          '<span class="chip' + (done ? ' done' : '') + '">' + (done ? '⚡ ' + lv : 'Play') + '</span></button>' +
+          '<button class="l-notes" type="button" data-notes="' + l.id + '">Notes</button></div>';
+      });
+      return '<div class="section-label dot-sage">' + esc(g[1]) + '</div><div class="grid2 lesson-grid">' + rows + '</div>';
     }).join('');
   }
   function showList() { $('#learnList').hidden = false; $('#lessonView').hidden = true; $('#learnHero').hidden = false; refresh(); }
@@ -1992,21 +1818,26 @@ window.REELS = {
     var idx = -1; D.lessons.forEach(function (l, i) { if (l.id === id) idx = i; });
     var l = D.lessons[idx]; if (!l) return;
     var playBtn = '<div class="btn-row center"><button class="btn primary" type="button" data-play="' + l.id + '">▶ Play the lesson</button></div>';
-    var h = '<button class="back-btn" type="button" id="backBtn">' + BACK_SVG + 'All lessons</button>' +
-      '<div class="lesson-head"><div class="big-icon" aria-hidden="true">' + l.icon + '</div><div class="eyebrow">Lesson ' + (idx + 1) + ' notes</div>' +
-      '<h2>' + esc(l.title) + '</h2><p>' + esc(l.why) + '</p>' + playBtn + '</div>' +
-      '<div class="section-label dot-sage">The full standard</div>' +
-      l.learn.map(function (b) {
-        return '<div class="glass"><div class="card-title">' + esc(b.h) + '</div>' + (b.p ? '<p class="lead">' + esc(b.p) + '</p>' : '') +
-          '<ul class="pts">' + b.pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>';
-      }).join('');
-    if (l.say) h += '<div class="section-label dot-sage">Say it like this</div><div class="glass"><p class="say">' + esc(l.say.t) + '</p>' + (l.say.n ? '<div class="card-body" style="margin-top:.5rem"><p>' + esc(l.say.n) + '</p></div>' : '') + '</div>';
-    h += '<div class="section-label dot-sage">What it looks like</div><div class="vs">' +
-      '<div class="vs-item vs-good"><b><i aria-hidden="true">✓</i>Like this</b><p>' + esc(l.vs.good) + '</p></div>' +
-      '<div class="vs-item vs-bad"><b><i aria-hidden="true">✕</i>Not like this</b><p>' + esc(l.vs.bad) + '</p></div></div>';
     var mine = l.floor.filter(forRole);
-    h += '<div class="section-label dot-sage">Follow, then do</div><div class="glass"><div class="eyebrow">Your trainer shows</div><div class="card-body"><p>' + esc(l.follow) + '</p></div>' +
-      '<div class="follow"><b>Then you do it on the floor</b><p>' + mine.length + ' floor check' + (mine.length === 1 ? '' : 's') + ' for ' + esc(roleName()) + '. They open when you finish the lesson.</p></div></div>' + playBtn;
+    var h = '<button class="back-btn" type="button" id="backBtn">' + BACK_SVG + 'All lessons</button>' +
+      '<div class="lesson-head"><div class="big-icon" aria-hidden="true">' + l.icon + '</div><div class="eyebrow">Lesson ' + (idx + 1) + ' · ' + esc(l.short) + '</div>' +
+      '<h2>' + esc(l.title) + '</h2></div>' +
+      '<div class="grid2 ww">' +
+        '<div class="glass why-card"><div class="eyebrow">Why it matters</div><p class="why-text">' + esc(l.why) + '</p></div>' +
+        '<div class="glass what-card"><div class="eyebrow">What you’ll learn</div><p class="what-hint">Tap any one for the full standard.</p><div class="what-list">' +
+          l.learn.map(function (b, j) {
+            return '<details class="what-item"><summary><span>' + (j + 1) + '</span><div><b>' + esc(b.h) + '</b><em>' + esc(b.p) + '</em></div><b class="chev" aria-hidden="true"></b></summary>' +
+              '<ul class="pts">' + b.pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></details>';
+          }).join('') + '</div></div>' +
+      '</div>' + playBtn +
+      '<div class="section-label dot-sage">On the floor</div><div class="grid2">' +
+        '<div class="vs">' +
+          '<div class="vs-item vs-good"><b><i aria-hidden="true">✓</i>Like this</b><p>' + esc(l.vs.good) + '</p></div>' +
+          '<div class="vs-item vs-bad"><b><i aria-hidden="true">✕</i>Not like this</b><p>' + esc(l.vs.bad) + '</p></div></div>' +
+        '<div class="glass"><div class="eyebrow">Your trainer shows</div><div class="card-body"><p>' + esc(l.follow) + '</p></div>' +
+          '<div class="follow"><b>Then you do it</b><p>' + mine.length + ' floor check' + (mine.length === 1 ? '' : 's') + ' for ' + esc(roleName()) + ', after the lesson.</p></div></div>' +
+      '</div>' +
+      '<div class="rule-callout"><span>The rule</span><b>' + esc(l.rule) + '</b></div>' + playBtn;
     var view = $('#lessonView'); view.innerHTML = h;
     $('#learnList').hidden = true; $('#learnHero').hidden = true; view.hidden = false;
     window.scrollTo(0, 0);
@@ -2036,20 +1867,22 @@ window.REELS = {
   function renderFloor() {
     renderAsks();
     renderFloorIntro();
-    $('#floorList').innerHTML = D.lessons.map(function (l, i) {
+    var firstOpen = false;
+    $('#floorList').innerHTML = '<div class="grid2 floor-grid">' + D.lessons.map(function (l, i) {
       var items = []; l.floor.forEach(function (f, fi) { if (forRole(f)) items.push({ f: f, k: l.id + ':' + fi }); });
       if (!items.length) return '';
-      var open = lessonDone(l.id);
-      return '<div class="section-label dot-yellow">Lesson ' + (i + 1) + '</div><div class="glass floor-group">' +
-        '<div class="card-title">' + esc(l.title) + '</div>' +
+      var open = lessonDone(l.id), got = items.filter(function (it) { return S.floor[it.k]; }).length, all = got === items.length;
+      var expand = open && !all && !firstOpen; if (expand) firstOpen = true;
+      var status = !open ? '<span class="acc-st lock">Locked</span>' : all ? '<span class="acc-st ok">✓ Done</span>' : '<span class="acc-st">' + got + ' of ' + items.length + '</span>';
+      return '<details class="glass acc floor-group"' + (expand ? ' open' : '') + ' data-l="' + l.id + '"><summary><i aria-hidden="true">' + l.icon + '</i><span><small>Lesson ' + (i + 1) + '</small>' + esc(l.title) + '</span>' + status + '</summary><div class="acc-body">' +
         (open ? '<div class="follow"><b>Your trainer shows</b><p>' + esc(l.follow) + '</p></div>' : '<div class="card-body"><p>Finish Lesson ' + (i + 1) + ' to open these checks.</p></div>') +
         '<ul class="checklist">' + items.map(function (it) {
           var tag = S.role === 'lead' && it.f.r !== 'all' ? '<span class="role-tag">' + it.f.r.toUpperCase() + '</span>' : '';
           return '<li><label class="check"><input type="checkbox" data-k="' + it.k + '"' + (S.floor[it.k] ? ' checked' : '') + (open ? '' : ' disabled') + '><span class="check-box">' + CHECK_SVG + '</span><span class="check-text">' + esc(it.f.t) + tag + '</span></label></li>';
         }).join('') + '</ul>' +
         (open ? '' : '<div class="btn-row"><button class="btn" type="button" data-open-lesson="' + l.id + '">Open Lesson ' + (i + 1) + '</button></div>') +
-        '</div>';
-    }).join('');
+        '</div></details>';
+    }).join('') + '</div>';
   }
   $('#floorList').addEventListener('change', function (e) {
     var c = e.target; if (!c.dataset || !c.dataset.k) return;
@@ -2057,6 +1890,10 @@ window.REELS = {
     save();
     var before = $('#floorIntro').classList.contains('glow-green');
     renderFloorIntro(); renderHome(); renderTest();
+    var grp = c.closest('details'); if (grp) {
+      var boxes = grp.querySelectorAll('input[data-k]'), got = 0; boxes.forEach(function (b) { if (b.checked) got++; });
+      var st = grp.querySelector('.acc-st'); st.className = 'acc-st' + (got === boxes.length ? ' ok' : ''); st.textContent = got === boxes.length ? '✓ Done' : got + ' of ' + boxes.length;
+    }
     if (!before && $('#floorIntro').classList.contains('glow-green')) bloom($('#floorIntro'));
   });
   $('#floorAsks').addEventListener('click', function (e) {
@@ -2378,35 +2215,24 @@ window.REELS = {
   });
   function renderGuide() {
     var g = D.guide;
-    function card(title, body, eyebrow) { return '<div class="glass">' + (eyebrow ? '<div class="eyebrow">' + esc(eyebrow) + '</div>' : '') + '<div class="card-title">' + esc(title) + '</div>' + body + '</div>'; }
-    function list(a, num) { return '<ul class="pts' + (num ? ' num' : '') + '">' + a.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>'; }
-    function rows(a, q) { return a.map(function (r) { return '<div class="trow"><span>' + esc(q ? r[1] : r[0]) + '</span><b>' + (q ? '“' + esc(r[0]) + '”' : esc(r[1])) + '</b></div>'; }).join(''); }
+    function list(arr, num) { return '<ul class="pts' + (num ? ' num' : '') + '">' + arr.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>'; }
+    function rows(arr, q) { return arr.map(function (r) { return '<div class="trow"><span>' + esc(q ? r[1] : r[0]) + '</span><b>' + (q ? '“' + esc(r[0]) + '”' : esc(r[1])) + '</b></div>'; }).join(''); }
+    function pick(v) { return typeof v === 'string' ? g[v] : v; }
+    function block(r) {
+      var body = r.rows ? rows(pick(r.rows), r.rows === 'callouts') : r.pills ? '<div class="pillset">' + pick(r.pills).map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div>' : list(pick(r.list), r.num);
+      return '<div class="ref"><div class="ref-t">' + esc(r.t) + '</div>' + body + '</div>';
+    }
+    function acc(icon, small, title, body, extra) {
+      return '<details class="glass acc"' + (extra || '') + '><summary><i aria-hidden="true">' + icon + '</i><span><small>' + esc(small) + '</small>' + esc(title) + '</span><b class="chev" aria-hidden="true"></b></summary><div class="acc-body">' + body + '</div></details>';
+    }
     $('#guideWrap').innerHTML =
-      '<div class="section-label dot-coral">Stay on your feet</div>' +
-      card('Shoe check, every week', list(g.shoes) + '<div class="card-body" style="margin-top:.6rem"><p>No usable slip resistant shoes, no shift.</p></div>', 'Required every shift') +
-      card('Call outs', rows(g.callouts, true)) +
-      '<div class="section-label dot-coral">Guest falls</div>' +
-      card('If a guest falls', list(g.guestfall, true), 'Care first. Facts second') +
-      card('What you say', list(g.guestsay)) +
-      card('The manager documents it', list(g.incident), 'Same shift, every time') +
-      '<div class="section-label dot-coral">Cuts and burns</div>' +
-      card('Grease fire', list(g.fire, true), 'Never water') +
-      card('If someone gets hurt', list(g.hurt)) +
-      '<div class="section-label dot-coral">Chemicals</div>' +
-      card('Read the label', list(g.label, true), 'Six parts on every label') +
-      card('The SDS', rows(g.sds), 'Sixteen sections. Know these four') +
-      card('In Michigan', list(g.mi), 'MIOSHA Right to Know') +
-      '<div class="section-label dot-coral">Lifting</div>' +
-      card('Lift smart', list(g.lift, true), 'Your back has to last') +
-      '<div class="section-label dot-teal">Temperatures</div>' +
-      card('The numbers', rows(g.temps), 'Danger Zone 41°F to 135°F') +
-      card('Cooling', list(g.cooling, true)) +
-      '<div class="section-label dot-teal">Storage</div>' +
-      card('Walk in shelves, top to bottom', list(g.shelves, true), 'Higher cook temp, lower shelf') +
-      '<div class="section-label dot-teal">Allergens</div>' +
-      card('The Big 9', '<div class="pillset">' + g.big9.map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div><div class="card-body" style="margin-top:.7rem"><p>Every allergy travels with the order. Never promise zero contact.</p></div>') +
-      '<div class="section-label dot-teal">People</div>' +
-      card('Report it before your shift', list(g.report) + '<div class="card-body" style="margin-top:.6rem"><p>Call your manager before your shift, as early as you can.</p></div>');
+      '<div class="glass rules-card"><div class="eyebrow">The 12 rules</div><ol class="rules">' +
+        D.lessons.map(function (l) { return '<li><i aria-hidden="true">' + l.icon + '</i><span>' + esc(l.rule) + '</span></li>'; }).join('') + '</ol></div>' +
+      '<div class="section-label dot-coral">If someone gets hurt</div>' +
+      acc('🩹', 'First aid', 'Burns, cuts, chemicals', list(g.hurt), ' open') +
+      '<div class="section-label dot-teal">Lesson by lesson</div><div class="grid2 acc-grid">' +
+        D.lessons.map(function (l, i) { return acc(l.icon, 'Lesson ' + (i + 1), l.short, '<p class="ref-rule">' + esc(l.rule) + '</p>' + l.ref.map(block).join('')); }).join('') +
+      '</div>';
   }
 
   /* ===== RENDER ===== */
@@ -2447,15 +2273,21 @@ window.MBReel = (function () {
 
   /* Turn reel entries into full cards, pulling quick checks, the good vs bad pair, and the trainer step from the lesson */
   function resolve(l) {
-    return (RE[l.id] || []).map(function (c) {
+    var intro = [
+      { k: 'why', e: l.icon, t: l.why },
+      { k: 'what', items: l.learn.map(function (b) { return [b.h, b.p]; }) }
+    ];
+    return intro.concat((RE[l.id] || []).map(function (c) {
       if (c.k === 'pick' && c.from != null) { var q = l.check[c.from]; return { k: 'pick', q: q.q, o: q.o, a: q.a, why: q.why }; }
       if (c.k === 'vs') return { k: 'vs', good: l.vs.good, bad: l.vs.bad };
       if (c.k === 'duet') return { k: 'duet', t: l.follow };
       return c;
-    });
+    }));
   }
   function cardText(c) {
     switch (c.k) {
+      case 'why': return 'Why it matters. ' + c.t;
+      case 'what': return 'What you’ll learn: ' + c.items.map(function (x) { return x[0]; }).join(', ') + '.';
       case 'big': return c.t + ' ' + (c.s || '');
       case 'list': return c.t + ': ' + c.items.join('. ') + '.';
       case 'reveal': return c.q + ' ' + c.a + '. ' + (c.s || '');
@@ -2478,11 +2310,15 @@ window.MBReel = (function () {
   }
 
   /* ===== CARD MARKUP ===== */
-  var KICK = { reveal: 'Guess first', pick: 'Quick pick', swipe: 'Swipe it', slider: 'Slide it', order: 'Tap in order', spot: 'Spot it', timer: 'Do it now', sayit: 'Say it out loud', duet: 'Duet with your trainer', vs: 'This or that', list: 'Quick hits' };
+  var KICK = { why: 'Why it matters', what: 'What you’ll learn', reveal: 'Guess first', pick: 'Quick pick', swipe: 'Swipe it', slider: 'Slide it', order: 'Tap in order', spot: 'Spot it', timer: 'Do it now', sayit: 'Say it out loud', duet: 'Duet with your trainer', vs: 'This or that', list: 'Quick hits' };
   function kicker(k) { return KICK[k] ? '<div class="rc-kick">' + KICK[k] + '</div>' : ''; }
   function inner(c, i) {
     var h = kicker(c.k);
     switch (c.k) {
+      case 'why':
+        return '<div class="rc-emoji" aria-hidden="true">' + c.e + '</div>' + h + '<h2 class="rc-mid rc-why-t">' + esc(c.t) + '</h2>';
+      case 'what':
+        return h + '<ol class="rc-list rc-what">' + c.items.map(function (x, j) { return '<li style="--d:' + (j * 0.12 + 0.15) + 's"><span>' + (j + 1) + '</span><div><b>' + esc(x[0]) + '</b><em>' + esc(x[1]) + '</em></div></li>'; }).join('') + '</ol>';
       case 'big':
         return '<div class="rc-emoji" aria-hidden="true">' + c.e + '</div><h2 class="rc-big">' + esc(c.t) + '</h2>' + (c.s ? '<p class="rc-sub">' + esc(c.s) + '</p>' : '');
       case 'list':
