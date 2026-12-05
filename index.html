@@ -621,7 +621,7 @@
   <section class="page active" id="page-home">
     <div class="hero rise d1">
       <h1 class="hero-headline">Nobody gets hurt.<br><em>Nobody gets sick.</em></h1>
-      <p class="hero-sub">Slips and falls, cuts, burns, chemicals, and food safety. Ten swipe lessons, your floor checks, and one test.</p>
+      <p class="hero-sub">Slips and falls, guest safety, cuts, burns, chemicals, lifting, and food safety. Twelve swipe lessons, your floor checks, and one test.</p>
     </div>
     <div class="glass rise d2" id="youCard">
       <div class="eyebrow">About you</div>
@@ -661,7 +661,7 @@
   <!-- LEARN -->
   <section class="page" id="page-learn">
     <div class="hero" id="learnHero">
-      <h1 class="hero-headline">Ten lessons.<br><em>One standard.</em></h1>
+      <h1 class="hero-headline">Twelve lessons.<br><em>One standard.</em></h1>
       <p class="hero-sub">Swipe through. Play every card. Stack your XP.</p>
     </div>
     <div id="learnList">
@@ -686,7 +686,7 @@
   <section class="page" id="page-test">
     <div class="hero">
       <h1 class="hero-headline">Prove it,<br><em>then own it.</em></h1>
-      <p class="hero-sub">36 questions. 90% to pass.</p>
+      <p class="hero-sub">40 questions. 90% to pass.</p>
     </div>
     <div id="testWrap"></div>
   </section>
@@ -745,11 +745,13 @@ window.FS = {
   noGives: [
     'Slip resistant shoes, in good shape, every shift. No shoes, no shift.',
     'See a spill, own the spill.',
+    'Guest down? Stay with them, get the manager, facts only.',
     'Cutting gloves for prep and long cutting sessions.',
     'Knives are hand wash only.',
     'Never water on a grease fire.',
     'No hot pours near small hands.',
     'Read the label. Wear the gear it calls for.',
+    'Over 50 pounds or awkward? Team lift or a cart.',
     'Sick means home.',
     'Wash before you glove.',
     '41°F or below. 135°F or above.',
@@ -758,10 +760,10 @@ window.FS = {
     'Every allergy travels with the order.'
   ],
   steps: [
-    ['Learn', 'Ten swipe lessons. Guess, sort, spot, and play every card.'],
+    ['Learn', 'Twelve swipe lessons. Guess, sort, spot, and play every card.'],
     ['Follow', 'Your trainer shows it on the floor.'],
     ['Do', 'You do it while your trainer watches.'],
-    ['Prove', 'A 36 question test. 90% to pass.'],
+    ['Prove', 'A 40 question test. 90% to pass.'],
     ['Sign and certify', 'You and your trainer both sign. You get a PDF certificate to share.']
   ],
   lessons: [
@@ -1308,11 +1310,10 @@ window.FS = {
           'Broken glass goes in the marked glass bin. Never the lined trash.',
           'Glass near food or ice: that food and ice are thrown out.'
         ] },
-        { h: 'Lift and carry', pts: [
-          'Lift with your legs, keep the load close, and turn with your feet, not your back.',
-          'Heavy or awkward? Get a second set of hands.',
+        { h: 'Carry', pts: [
           'Trays: weight in the center, carried at your shoulder.',
-          'Never overload a bus tub. Overloaded tubs get dropped.'
+          'Never overload a bus tub. Overloaded tubs get dropped.',
+          'Lift Smart covers heavy lifting in full.'
         ] },
         { h: 'Report every injury', pts: [
           'Tell the manager on duty right away, no matter how small. Guest or teammate.'
@@ -1332,7 +1333,128 @@ window.FS = {
         { t: 'Run one spill from sign to dry.', r: 'all' },
         { t: 'Carry a loaded tray the safe way.', r: 'foh' },
         { t: 'Check the entry mats and entryway.', r: 'foh' },
-        { t: 'Lift and carry a case the safe way.', r: 'boh' }
+        { t: 'Check the walk in floor and the back door for ice and spills.', r: 'boh' }
+      ]
+    },
+    {
+      id: 'guests', icon: '🧍', title: 'Watch Their Step', tag: 'Guest slips and falls', mins: 5,
+      why: 'A guest who falls can get badly hurt, and falls are one of the most common injury claims a restaurant faces. Almost every one can be prevented. What you do before a fall, and right after one, protects the guest and the restaurant.',
+      learn: [
+        { h: 'Guests don’t watch the floor', p: 'They are looking at menus, phones, their kids, and each other. You watch the floor for them.', pts: [
+          'Eyes down every time you cross your section: spilled drinks, ice, dropped food, sugar packets, straw wrappers.',
+          'Dropped ice is a fall waiting to happen. Pick it up now.',
+          'Restrooms get checked on a schedule. Water on tile is one of the top spots for guest falls.',
+          'Give the entry, the host stand, and the path to the restrooms extra attention.'
+        ] },
+        { h: 'Fix it or flag it', p: 'After a fall, the first questions are: did we know about it, should we have known, and what did we do about it?', pts: [
+          'Fix it now if you can.',
+          'Can’t fix it? Block it, sign it, and tell a manager right away.',
+          'Never walk past a spill to finish a task.',
+          'Report what you can’t fix: a loose tile, a wobbly chair, a lifted mat, a cracked step, a burnt out light.'
+        ] },
+        { h: 'Watch for', pts: [
+          'Kids running between tables. Ask the parents, kindly, to help keep them seated.',
+          'Bags, coats, high chairs, and boosters left in the aisle.',
+          'Guests with a cane, a walker, or a slow step. Offer an arm or a table closer to the door.',
+          'Weather days: a wet entry, wet shoes, and salt and slush tracked in.',
+          'Outside: ice, snow, and dark spots on the walk or in the lot. Tell a manager.'
+        ] },
+        { h: 'Logs tell the truth', p: 'Floor and restroom checks get written down when they happen.', pts: [
+          'Initial the log when you do the check. Not before, not later.',
+          'Missed one? Do it now and write the real time.',
+          'Never fill in a check you did not do.',
+          'Found a hazard? Write what you found and what you did about it.'
+        ] },
+        { h: 'If a guest falls', p: 'Care first. Facts second.', pts: [
+          'Go to them right away. Stay calm, and stay with them.',
+          'Ask if they are hurt. Don’t pull them up or move them. Let them get up when they are ready.',
+          'Hurt badly, or hit their head? Call 911.',
+          'Get the manager on duty right away.',
+          'Keep other guests clear of the spot.'
+        ] },
+        { h: 'What you say', p: 'Show you care. Never guess about what happened or who is at fault.', pts: [
+          'Say: “Are you okay? Stay right here. I’m getting my manager.”',
+          'Never say: “That floor has been wet all morning,” “That’s our fault,” or “We’ll pay for it.”',
+          'Never blame the guest.',
+          'Only the manager talks about bills, insurance, or comps.',
+          'Don’t post about it, share photos, or talk about it with other guests.'
+        ] },
+        { h: 'The manager documents it', p: 'Same shift, every time. Even when the guest says they are fine.', pts: [
+          'Photos of the spot, the floor, the signs, and the lighting. Before cleanup, if it is safe.',
+          'The incident report, with what happened in the guest’s own words.',
+          'Names and phone numbers of witnesses, and every team member on shift.',
+          'Camera footage saved before it records over.',
+          'Anything involved, like a broken chair, kept until the manager says otherwise.',
+          'Your part: tell the manager exactly what you saw. Facts only.'
+        ] }
+      ],
+      vs: { good: '“Are you okay? Stay right here. I’m getting my manager.”', bad: '“Oh no, that floor’s been wet all morning. Sorry, that’s on us.”' },
+      follow: 'A walk through your section and the restrooms with your eyes on the floor, where the incident report form lives, and exactly what you would say and do if a guest fell in front of you.',
+      check: [
+        { q: 'A guest slips and is on the floor. First move?', o: ['Help them up fast', 'Go to them, keep them still, and get the manager', 'Grab the mop', 'Ask what happened'], a: 1, why: 'Never pull a guest up. Stay with them and get the manager.' },
+        { q: 'The guest asks, “Was that floor wet?” You say…', o: ['“Yeah, it’s been wet all morning.”', '“That’s our fault, we’ll cover it.”', '“Are you hurt? Let me get my manager.”', '“You should watch where you walk.”'], a: 2, why: 'Care first. Facts go to the manager, not guesses.' },
+        { q: 'You missed the 11:00 restroom check. You…', o: ['Initial it for 11:00 anyway', 'Do the check now and log the real time', 'Wait for the next one', 'Ask a teammate to initial it'], a: 1, why: 'Logs tell the truth. Do it now, and write the real time.' },
+        { q: 'After a guest falls, the manager saves…', o: ['Nothing, if the guest says they are fine', 'Photos, the incident report, witness names, and the camera footage', 'Only the receipt', 'A comp ticket'], a: 1, why: 'Same shift, every time. Even when the guest says they are fine.' }
+      ],
+      floor: [
+        { t: 'Walk your section and the restrooms with your trainer, eyes on the floor.', r: 'foh' },
+        { t: 'Initial a floor or restroom check log the right way.', r: 'foh' },
+        { t: 'Show where the incident report form lives.', r: 'all' },
+        { t: 'Talk your trainer through a guest fall, word for word.', r: 'all' }
+      ]
+    },
+    {
+      id: 'lift', icon: '📦', title: 'Lift Smart', tag: 'Heavy lifting and carrying', mins: 5,
+      why: 'Back injuries come from lifting too much, lifting wrong, or twisting while you lift. A hurt back can take you off the schedule for weeks. Every case, stock pot, ice bucket, and bus tub counts.',
+      learn: [
+        { h: 'Size it up first', p: 'Before you lift, feel the weight and plan the path.', pts: [
+          'Tip a corner to feel the weight, and check the case for the weight.',
+          'Clear the path, and know where it is going before you pick it up.',
+          'Over 50 pounds, or awkward at any weight? Team lift, or use a dolly or cart. Your restaurant may set a lower limit.',
+          'Ask for help. Nobody gets points for lifting alone.'
+        ] },
+        { h: 'The lift', pts: [
+          'Feet shoulder width apart, close to the load.',
+          'Bend your knees and hips, not your back. Back straight, chest up.',
+          'Firm grip with both hands.',
+          'Lift with your legs, smooth and steady. No jerking.',
+          'Keep it close, between your knees and your shoulders.',
+          'Turn with your feet. Never twist your back.'
+        ] },
+        { h: 'Team lift', pts: [
+          'One person leads and calls the count: “Ready, lift.”',
+          'Lift together, walk together, set it down together.'
+        ] },
+        { h: 'Where heavy goes', p: 'Heavy lives between your knees and your shoulders.', pts: [
+          'Heavy cases go on the middle shelves. Light items go up high.',
+          'Never lift anything heavy over your head, and never from a step stool.',
+          'Break big loads down. Two trips beat one injury.',
+          'Push carts, don’t pull them, and keep them light enough to stop.'
+        ] },
+        { h: 'Kitchen heavy hitters', pts: [
+          'Stock pots: never carry a full, hot pot. Ladle it down or get help.',
+          'Fryer oil: let it cool, and use the oil caddy or filter system. Never carry hot oil in a bucket.',
+          'Ice buckets, bus tubs, and trash: fill them to what you can carry with good form, not to the top.',
+          'Deliveries: dolly the heavy cases. Don’t carry a stack you can’t see over.'
+        ] },
+        { h: 'Listen to your body', pts: [
+          'Warm up before a big delivery or a heavy prep day.',
+          'Pain, a pinch, or numbness? Stop and tell the manager. Every strain gets reported, even small ones.'
+        ] }
+      ],
+      vs: { good: 'Tips the case to feel the weight, calls a partner over, and counts it: “Ready, lift.”', bad: 'Bends at the waist, yanks the case off the floor, and twists to the shelf.' },
+      follow: 'A case from the floor to a shelf, a team lift with a count, and where the dolly and carts live.',
+      check: [
+        { q: 'You lift a case off the floor. You bend…', o: ['At the waist, legs straight', 'Your knees and hips, back straight', 'Sideways', 'Only your arms'], a: 1, why: 'Your legs do the lifting. Your back stays straight.' },
+        { q: 'You need to turn while carrying a case. You…', o: ['Twist at the waist', 'Turn with your feet', 'Toss it to a teammate', 'Turn fast'], a: 1, why: 'Never twist your back. Your feet do the turning.' },
+        { q: 'A case is over 50 pounds. You…', o: ['Lift it fast before it gets hard', 'Team lift, or use a dolly or cart', 'Drag it by a corner', 'Leave it for the next shift'], a: 1, why: 'Nobody gets points for lifting alone.' },
+        { q: 'Heavy cases are stored on…', o: ['The top shelf', 'The middle shelves', 'The floor of the walkway', 'Wherever there is space'], a: 1, why: 'Between your knees and shoulders. Light items go high.' }
+      ],
+      floor: [
+        { t: 'Lift a case from the floor to a shelf the safe way.', r: 'all' },
+        { t: 'Run a team lift with a partner, with a count.', r: 'all' },
+        { t: 'Show where the dolly and carts live.', r: 'all' },
+        { t: 'Stock a delivery: heavy in the middle, light up high.', r: 'boh' }
       ]
     }
   ],
@@ -1341,6 +1463,9 @@ window.FS = {
     { q: 'Which shoe is usable for a shift?', o: ['Running shoes with a mesh top and no slip resistant sole', 'Clogs with holes and an open back', 'Slip resistant, deep tread, closed heel, laced', 'Slip resistant, but worn smooth at the heel'], a: 2 },
     { q: 'The wet floor sign stays out until…', o: ['The mop is put away', 'The floor is dry', 'The manager walks by', 'The end of the shift'], a: 1 },
     { q: 'Broken glass goes in…', o: ['The lined trash', 'The marked glass bin', 'A bus tub', 'The recycling'], a: 1 },
+    { q: 'A guest falls in the dining room. You…', o: ['Help them up right away', 'Stay with them, don’t move them, and get the manager', 'Clean up the spill first', 'Hand them a form to fill out'], a: 1 },
+    { q: 'A guest who fell asks if the floor was wet. You…', o: ['Agree it has been wet all day', 'Say it was your fault', 'Ask if they are hurt and get the manager', 'Offer to pay their bills'], a: 2 },
+    { q: 'You missed a restroom check. On the log you…', o: ['Write the scheduled time', 'Do the check now and write the real time', 'Leave it and skip to the next one', 'Initial it for later'], a: 1 },
     { q: 'A knife falls off the board. You…', o: ['Catch it by the handle', 'Step back and let it fall', 'Trap it with your foot', 'Grab it with a towel'], a: 1 },
     { q: 'Cutting gloves go on for…', o: ['Only the slicer', 'Prep and long cutting sessions', 'Never, they slow you down', 'Only when a manager is watching'], a: 1 },
     { q: 'You get a small cut on your finger. You…', o: ['Keep working', 'Tell a manager, bandage it, and put a glove over it', 'Rinse it and keep going', 'Wrap it in a napkin'], a: 1 },
@@ -1353,6 +1478,7 @@ window.FS = {
     { q: 'A chemical goes into a spray bottle. The bottle needs…', o: ['Nothing, everyone knows what it is', 'A label with the product name and its hazards', 'A piece of tape', 'A date only'], a: 1 },
     { q: 'A chemical splashes in your eye. Flush it for at least…', o: ['1 minute', '5 minutes', '15 minutes', '1 hour'], a: 2 },
     { q: 'Never mix…', o: ['Soap and water', 'Bleach and ammonia', 'Sanitizer and water', 'Ice and water'], a: 1 },
+    { q: 'The safe way to lift a heavy case off the floor…', o: ['Bend at the waist and pull', 'Knees bent, back straight, load close, lift with your legs', 'Straight legs, then twist to the shelf', 'Slide it up the shelf edge'], a: 1 },
     { q: 'A full handwash takes at least…', o: ['5 seconds', '10 seconds', '20 seconds', '60 seconds'], a: 2 },
     { q: 'Hand sanitizer can replace a handwash.', o: ['True', 'False'], a: 1 },
     { q: 'Which symptom means you stay home and call a manager?', o: ['A stiff neck', 'Vomiting', 'A headache', 'Sore feet'], a: 1 },
@@ -1396,12 +1522,16 @@ window.FS = {
     fire: ['Shut off the heat if it is safe.', 'Slide a lid or sheet pan over it.', 'Too big? Pull the hood system or use the Class K extinguisher.', 'Get everyone out and call 911. Never water.'],
     label: ['Product name', 'Signal word: Danger is worse than Warning', 'Pictograms', 'Hazard statements', 'Precautionary statements', 'Supplier name and phone'],
     sds: [['Section 2', 'Hazards'], ['Section 4', 'First aid'], ['Section 6', 'Spills'], ['Section 8', 'Protective gear']],
+    guestfall: ['Go to them and stay with them.', 'Don’t pull them up or move them. Hurt badly or hit their head? Call 911.', 'Get the manager on duty.', 'Keep other guests clear of the spot.', 'Tell the manager exactly what you saw. Facts only.'],
+    guestsay: ['Say: “Are you okay? Stay right here. I’m getting my manager.”', 'Never guess what happened, and never blame the guest.', 'Never say “That’s our fault” or “We’ll pay for it.” Only the manager talks bills, insurance, or comps.', 'No posts, no photos shared, no talk with other guests.'],
+    incident: ['Photos of the spot before cleanup, if it is safe', 'The incident report, in the guest’s own words', 'Witness names, and every team member on shift', 'Camera footage saved before it records over', 'Anything involved kept, like a broken chair'],
+    lift: ['Size it up: tip a corner, check the weight, clear the path.', 'Feet wide, bend your knees and hips, back straight.', 'Firm grip, load close, lift with your legs.', 'Turn with your feet. Never twist.', 'Over 50 pounds or awkward? Team lift, dolly, or cart.'],
     mi: ['A Right to Know poster shows where the SDS are kept.', 'A new or revised SDS gets a posted notice within 5 working days, up for 10 working days.']
   }
 };
 
 /* Lesson order: injuries first, then the food safety basics */
-window.FS.lessons = ['floors', 'knife', 'burns', 'hot', 'chem', 'hands', 'temps', 'raw', 'allergy', 'clean'].map(function (id) {
+window.FS.lessons = ['floors', 'guests', 'knife', 'burns', 'hot', 'chem', 'lift', 'hands', 'temps', 'raw', 'allergy', 'clean'].map(function (id) {
   return window.FS.lessons.filter(function (l) { return l.id === id; })[0];
 });
 
@@ -1411,6 +1541,68 @@ window.FS.lessons = ['floors', 'knife', 'burns', 'hot', 'chem', 'hands', 'temps'
    Kinds: big, list, reveal, pick, swipe, slider, order, spot, timer, sayit, duet, vs.
    pick with "from" reuses that lesson's quick check question. */
 window.REELS = {
+  guests: [
+    { k: 'big', e: '🧍', t: 'Guests don’t watch the floor. You do.', s: 'They’re looking at menus, phones, and their kids. Every spill in the dining room is yours to catch.' },
+    { k: 'reveal', q: 'Where do a lot of guest falls happen?', a: 'The restroom.', s: 'Water on tile, and nobody watching. Restrooms get checked on a schedule and logged.' },
+    { k: 'spot', t: 'Tap every fall waiting to happen', tiles: [
+      { e: '🧊', t: 'Ice cubes under the drink station', bad: true }, { e: '⚠️', t: 'Wet floor sign by the freshly mopped entry' },
+      { e: '🎒', t: 'A backpack in the aisle', bad: true }, { e: '🏃', t: 'Kids racing between tables', bad: true },
+      { e: '🟫', t: 'Entry mat lying flat and dry' }, { e: '💡', t: 'A burnt out light by the steps', bad: true },
+      { e: '🚻', t: 'Restroom floor wet, nobody told', bad: true }, { e: '🪑', t: 'High chair tucked in at the end of the table' }
+    ] },
+    { k: 'big', e: '🛑', t: 'Fix it or flag it.', s: 'After a fall, the first questions are: did we know, should we have known, and what did we do? Can’t fix it? Block it, sign it, tell a manager.' },
+    { k: 'pick', from: 0 },
+    { k: 'order', t: 'Guest down. Tap it in order.', items: ['Go to them and stay with them', 'Ask if they’re hurt. Don’t move them', 'Get the manager on duty', 'Keep other guests clear', 'Tell the manager what you saw. Facts only'] },
+    { k: 'big', e: '🤝', t: 'Care first. Facts second.', s: 'Show you care. Never guess about what happened or who is at fault.' },
+    { k: 'sayit', t: '“Are you okay? Stay right here. I’m getting my manager.”', s: 'Calm, kind, and nothing you would have to take back.' },
+    { k: 'swipe', t: 'Say it, or never say it?', l: 'Never say', r: 'Say it', items: [
+      { t: '“Are you hurt? Let me get my manager.”', r: true },
+      { t: '“That floor’s been wet all morning.”', r: false, why: 'Never guess about the floor. Facts go to the manager.' },
+      { t: '“That’s on us. We’ll pay for everything.”', r: false, why: 'Only the manager talks about bills, insurance, or comps.' },
+      { t: '“Take your time. Get up when you’re ready.”', r: true },
+      { t: '“You should watch where you’re walking.”', r: false, why: 'Never blame the guest.' }
+    ] },
+    { k: 'pick', from: 1 },
+    { k: 'big', e: '📋', t: 'Logs tell the truth.', s: 'Initial a floor or restroom check when you do it. Missed one? Do it now and write the real time.' },
+    { k: 'pick', from: 2 },
+    { k: 'list', t: 'The manager documents it. Same shift, every time.', items: ['Photos of the spot, before cleanup if it’s safe', 'The incident report, in the guest’s own words', 'Witness names, and everyone on shift', 'Camera footage saved before it records over', 'Anything involved kept, like a broken chair'] },
+    { k: 'pick', from: 3 },
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Stepping over dropped ice to drop a check.', r: false, why: 'Pick it up now. Ice is a fall waiting to happen.' },
+      { t: 'Asking parents, kindly, to keep running kids seated.', r: true },
+      { t: 'Offering an arm to a guest with a cane on a wet day.', r: true },
+      { t: 'Posting about a guest’s fall on social media.', r: false, why: 'Never. Only the manager talks about it.' },
+      { t: 'Telling a manager about a wobbly chair you can’t fix.', r: true }
+    ] },
+    { k: 'vs' },
+    { k: 'duet' }
+  ],
+  lift: [
+    { k: 'big', e: '📦', t: 'Your back has to last your whole career.', s: 'Lift too much, lift wrong, or twist while you lift, and it can take you off the schedule for weeks.' },
+    { k: 'reveal', q: 'Guess. The most one person should lift alone, in a perfect lift?', a: '51 pounds.', s: 'That’s the NIOSH limit, and only for a perfect lift. Lifting from the floor, reaching, or twisting drops it fast. Over 50 or awkward? Team lift or a cart.' },
+    { k: 'order', t: 'The lift. Tap it in order.', items: ['Size it up and clear the path', 'Feet wide, close to the load', 'Bend knees and hips, back straight', 'Firm grip, load close', 'Lift with your legs', 'Turn with your feet'] },
+    { k: 'pick', from: 0 },
+    { k: 'spot', t: 'Tap every bad lift', tiles: [
+      { e: '🙇', t: 'Bent at the waist, legs straight', bad: true }, { e: '🏋️', t: 'Knees bent, back straight, load close' },
+      { e: '🔄', t: 'Twisting to set a case on the shelf', bad: true }, { e: '🛒', t: 'Dolly for a stack of cases' },
+      { e: '🪜', t: 'Carrying a heavy case up a step stool', bad: true }, { e: '🙆', t: 'A case held out at arm’s length', bad: true }
+    ] },
+    { k: 'pick', from: 1 },
+    { k: 'big', e: '🤝', t: 'Over 50 pounds or awkward? Team lift.', s: 'Or grab a dolly or a cart. Nobody gets points for lifting alone.' },
+    { k: 'sayit', t: '“Ready, lift.”', s: 'One leader calls the count. Lift together, walk together, set it down together.' },
+    { k: 'pick', from: 2 },
+    { k: 'big', e: '🗄️', t: 'Heavy lives in the middle.', s: 'Between your knees and your shoulders. Light items up high. Nothing heavy over your head.' },
+    { k: 'pick', from: 3 },
+    { k: 'swipe', t: 'Unsafe or safe?', l: 'Unsafe', r: 'Safe', items: [
+      { t: 'Carrying a full, hot stock pot across the kitchen.', r: false, why: 'Ladle it down or get help.' },
+      { t: 'Pushing the cart instead of pulling it.', r: true },
+      { t: 'Filling the ice bucket to the brim.', r: false, why: 'Fill it to what you can carry with good form.' },
+      { t: 'Two trips instead of one overloaded one.', r: true },
+      { t: 'Telling a manager about a back twinge after the delivery.', r: true }
+    ] },
+    { k: 'vs' },
+    { k: 'duet' }
+  ],
   chem: [
     { k: 'big', e: '🧴', t: 'Cleaners clean. They also burn.', s: 'Skin, eyes, and lungs. Read the label every time.' },
     { k: 'reveal', q: 'You have the right to know what?', a: 'Every chemical you work with.', s: 'What it is, how it can hurt you, and how to protect yourself. Ask to see any SDS, any time.' },
@@ -2034,7 +2226,7 @@ window.REELS = {
       '<div class="cert-topics"><span>Training covered</span><ul>' + D.lessons.map(function (l) { return '<li>' + esc(l.title) + '</li>'; }).join('') + '</ul></div>' +
       '<div class="cert-sigs"><div><img alt="Signature of ' + esc(s.name) + '" src="' + s.empSig + '"><b>' + esc(s.name) + '</b><span>Team member</span></div>' +
         '<div><img alt="Signature of ' + esc(s.trainer) + '" src="' + s.trSig + '"><b>' + esc(s.trainer) + '</b><span>Trainer</span></div></div>' +
-      '<p class="cert-foot">Includes Hazard Communication training on chemical labels, Safety Data Sheets, and protective equipment. Built on FDA Food Code guidance. Local health codes and restaurant policies come first.</p>' +
+      '<p class="cert-foot">Includes Hazard Communication training on chemical labels, Safety Data Sheets, and protective equipment, plus guest fall response and safe lifting. Built on FDA Food Code guidance. Local health codes and restaurant policies come first.</p>' +
       '</div>' +
       '<div class="glass cert-actions"><div class="btn-row" style="margin-top:0"><button class="btn primary" type="button" id="pdfBtn">Share PDF</button>' +
         (inArtifact ? '' : '<button class="btn" type="button" id="printBtn">Print</button>') + '</div>' +
@@ -2103,7 +2295,7 @@ window.REELS = {
     doc.setFont('helvetica', 'bold'); doc.setFontSize(8); doc.setTextColor(210, 69, 47); doc.text('TRAINING COVERED', 58, 330);
     doc.setFont('helvetica', 'normal'); doc.setFontSize(10.5); ink();
     D.lessons.forEach(function (l, i) {
-      var col = i < 5 ? 0 : 1, row = i % 5, x0 = 58 + col * 340, y0 = 350 + row * 18;
+      var per = Math.ceil(D.lessons.length / 2), col = i < per ? 0 : 1, row = i % per, x0 = 58 + col * 340, y0 = 348 + row * Math.min(18, 84 / Math.max(1, per - 1));
       doc.setDrawColor(63, 191, 131); doc.setLineWidth(1.8); doc.lines([[3, 3], [6, -7]], x0, y0 - 3, [1, 1], 'S', false);
       doc.text((i + 1) + '. ' + l.title + ' (' + l.tag + ')', x0 + 16, y0);
     });
@@ -2115,7 +2307,7 @@ window.REELS = {
     }
     sig(s.empSig, s.name, 'Team member', 58); sig(s.trSig, s.trainer, 'Trainer', W - 58 - 260);
     doc.setFontSize(8); doc.setTextColor(120, 120, 125);
-    doc.text('Includes Hazard Communication training on chemical labels, Safety Data Sheets, and protective equipment.', W / 2, 556, { align: 'center' });
+    doc.text('Includes Hazard Communication training on chemical labels, Safety Data Sheets, and protective equipment, plus guest fall response and safe lifting.', W / 2, 556, { align: 'center' });
     doc.text('Built on FDA Food Code guidance. Local health codes and restaurant policies come first.', W / 2, 567, { align: 'center' });
     return doc.output('blob');
   }
@@ -2193,6 +2385,10 @@ window.REELS = {
       '<div class="section-label dot-coral">Stay on your feet</div>' +
       card('Shoe check, every week', list(g.shoes) + '<div class="card-body" style="margin-top:.6rem"><p>No usable slip resistant shoes, no shift.</p></div>', 'Required every shift') +
       card('Call outs', rows(g.callouts, true)) +
+      '<div class="section-label dot-coral">Guest falls</div>' +
+      card('If a guest falls', list(g.guestfall, true), 'Care first. Facts second') +
+      card('What you say', list(g.guestsay)) +
+      card('The manager documents it', list(g.incident), 'Same shift, every time') +
       '<div class="section-label dot-coral">Cuts and burns</div>' +
       card('Grease fire', list(g.fire, true), 'Never water') +
       card('If someone gets hurt', list(g.hurt)) +
@@ -2200,6 +2396,8 @@ window.REELS = {
       card('Read the label', list(g.label, true), 'Six parts on every label') +
       card('The SDS', rows(g.sds), 'Sixteen sections. Know these four') +
       card('In Michigan', list(g.mi), 'MIOSHA Right to Know') +
+      '<div class="section-label dot-coral">Lifting</div>' +
+      card('Lift smart', list(g.lift, true), 'Your back has to last') +
       '<div class="section-label dot-teal">Temperatures</div>' +
       card('The numbers', rows(g.temps), 'Danger Zone 41°F to 135°F') +
       card('Cooling', list(g.cooling, true)) +
